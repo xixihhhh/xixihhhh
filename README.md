@@ -9,6 +9,16 @@
 </p>
 
 <p align="center">
+  <a href="https://xixihhhh.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/suite-stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/suite-stats-light.svg" />
+      <img alt="Live GitHub Stars, Forks, and Release Downloads across ClipForge, HotClip, and Dramake" src="./assets/suite-stats-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   Building open-source, local-first AI video tools for creators and coding agents.<br />
   专注开源、本地优先、无水印的 AI 视频生产工具链。
 </p>
@@ -54,6 +64,22 @@ Use any tool standalone, or chain **`HotClip → Dramake → ClipForge`** throug
 ---
 
 ## Quick Start for AI Agents & Creators
+
+### Desktop Install (macOS & Windows)
+
+```bash
+# macOS (Apple Silicon) via Homebrew Cask
+brew install --cask xixihhhh/tap/clipforge
+brew install --cask xixihhhh/tap/hotclip
+```
+
+```powershell
+# Windows via Scoop
+scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
+scoop install xixihhhh/clipforge xixihhhh/hotclip
+```
+
+### Coding Agents (Skills, Plugins & MCP)
 
 All three repositories ship standard `SKILL.md` packages alongside native plugin manifests for **Claude Code** (`.claude-plugin/marketplace.json`), **OpenAI Codex** (`.agents/plugins/marketplace.json`), **Cursor**, and **MCP**.
 
