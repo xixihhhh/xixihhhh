@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" fill="none" role="img" aria-label="Open AI Video Suite Pipeline Architecture: HotClip to Dramake to ClipForge via shot-manifest.json v1.0">
+  <!-- Frame -->
+  <rect width="1200" height="390" rx="16" fill="#0B0C0E"/>
+  <rect x="0.5" y="0.5" width="1199" height="389" rx="15.5" stroke="#242830"/>
+
+  <!-- Header -->
+  <text x="40" y="42" fill="#8C93A2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">PIPELINE ARCHITECTURE  ·  OPEN INTERCHANGE FLYWHEEL</text>
+  <text x="1160" y="42" text-anchor="end" fill="#6F7684" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">schema_version: "1.0"</text>
+  <line x1="40" y1="58" x2="1160" y2="58" stroke="#1E222A"/>
+
+  <!-- STAGE 1: HotClip -->
+  <rect x="40" y="80" width="332" height="176" rx="12" fill="#121417" stroke="#282E38"/>
+  <rect x="40" y="80" width="332" height="4" rx="2" fill="#F05A2B"/>
+  <text x="62" y="112" fill="#F05A2B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">STAGE 01 · EXTRACT</text>
+  <text x="350" y="112" text-anchor="end" fill="#6F7684" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">AGPL-3.0</text>
+  <text x="62" y="142" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">HotClip</text>
+  <text x="62" y="164" fill="#9AA1AE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Long videos, podcasts &amp; livestream VODs</text>
+
+  <line x1="62" y1="180" x2="350" y2="180" stroke="#22262F"/>
+  <text x="62" y="201" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• 10-signal multimodal evidence &amp; danmaku</text>
+  <text x="62" y="221" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Local ASR + multi-segment highlight cuts</text>
+  <text x="62" y="241" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Desktop · CLI · 12-tool MCP · Skill</text>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="372" y1="168" x2="430" y2="168" stroke="#4D5564" stroke-width="1.6"/>
+  <path d="M 424 162 L 432 168 L 424 174" stroke="#7E8796" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- STAGE 2: Dramake -->
+  <rect x="434" y="80" width="332" height="176" rx="12" fill="#121417" stroke="#282E38"/>
+  <rect x="434" y="80" width="332" height="4" rx="2" fill="#2DD4BF"/>
+  <text x="456" y="112" fill="#2DD4BF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">STAGE 02 · DIRECT &amp; QA</text>
+  <text x="744" y="112" text-anchor="end" fill="#6F7684" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">MIT</text>
+  <text x="456" y="142" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">Dramake</text>
+  <text x="456" y="164" fill="#9AA1AE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">AI short-drama director skill for agents</text>
+
+  <line x1="456" y1="180" x2="744" y2="180" stroke="#22262F"/>
+  <text x="456" y="201" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Character/prop/voice bible &amp; storyboard</text>
+  <text x="456" y="221" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Multi-model routing + 4-gate anti-slop QA</text>
+  <text x="456" y="241" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Offline Python validation &amp; rough-cut CLI</text>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="766" y1="168" x2="824" y2="168" stroke="#4D5564" stroke-width="1.6"/>
+  <path d="M 818 162 L 826 168 L 818 174" stroke="#7E8796" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- STAGE 3: ClipForge -->
+  <rect x="828" y="80" width="332" height="176" rx="12" fill="#121417" stroke="#282E38"/>
+  <rect x="828" y="80" width="332" height="4" rx="2" fill="#60A5FA"/>
+  <text x="850" y="112" fill="#60A5FA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.2">STAGE 03 · PRODUCE &amp; SCALE</text>
+  <text x="1138" y="112" text-anchor="end" fill="#6F7684" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">AGPL-3.0</text>
+  <text x="850" y="142" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">ClipForge</text>
+  <text x="850" y="164" fill="#9AA1AE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">E-commerce &amp; UGC short-video factory</text>
+
+  <line x1="850" y1="180" x2="1138" y2="180" stroke="#22262F"/>
+  <text x="850" y="201" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Product-locked I2V + 10 kinetic overlays</text>
+  <text x="850" y="221" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Local TTS, lip-sync &amp; N×M variant matrix</text>
+  <text x="850" y="241" fill="#C4C9D4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">• Web · Electron · Docker · 40-tool MCP</text>
+
+  <!-- Vertical Drop Connectors to Shared Bus -->
+  <line x1="206" y1="256" x2="206" y2="294" stroke="#F05A2B" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="206" cy="294" r="3.5" fill="#F05A2B"/>
+
+  <line x1="600" y1="256" x2="600" y2="294" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="600" cy="294" r="3.5" fill="#2DD4BF"/>
+
+  <line x1="994" y1="256" x2="994" y2="294" stroke="#60A5FA" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <circle cx="994" cy="294" r="3.5" fill="#60A5FA"/>
+
+  <!-- Shared Interchange Bus -->
+  <rect x="40" y="294" width="1120" height="68" rx="10" fill="#14171C" stroke="#2B313D"/>
+  <text x="62" y="322" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">shot-manifest.json (v1.0)</text>
+  <text x="62" y="344" fill="#8C93A2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">tracks[] · shots[] · source_in_s / timeline_in_s · hooks · scores · word-timed subtitles</text>
+
+  <!-- Output Badges on Right of Bus -->
+  <rect x="692" y="311" width="108" height="34" rx="6" fill="#0B0C0E" stroke="#2B313D"/>
+  <text x="746" y="332" text-anchor="middle" fill="#D5DAE3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">MP4 9:16/3:4</text>
+
+  <rect x="810" y="311" width="122" height="34" rx="6" fill="#0B0C0E" stroke="#2B313D"/>
+  <text x="871" y="332" text-anchor="middle" fill="#D5DAE3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Jianying Draft</text>
+
+  <rect x="942" y="311" width="100" height="34" rx="6" fill="#0B0C0E" stroke="#2B313D"/>
+  <text x="992" y="332" text-anchor="middle" fill="#D5DAE3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">FCPXML / EDL</text>
+
+  <rect x="1052" y="311" width="90" height="34" rx="6" fill="#0B0C0E" stroke="#2B313D"/>
+  <text x="1097" y="332" text-anchor="middle" fill="#D5DAE3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">review.html</text>
+</svg>

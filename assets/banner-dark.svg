@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Open AI Video Suite by xixihhhh">
+  <defs>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#181C22" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="rail-dark" x1="64" y1="248" x2="1136" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F05A2B"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 52) rotate(148) scale(360 220)">
+      <stop offset="0%" stop-color="#F05A2B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#F05A2B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="320" rx="16" fill="#0B0C0E"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid-dark)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow-dark)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="15.5" stroke="#242830"/>
+
+  <!-- Viewfinder Registration Marks -->
+  <path d="M 28 44 L 28 28 L 44 28" stroke="#3E4552" stroke-width="1.5" stroke-linecap="square"/>
+  <path d="M 1156 28 L 1172 28 L 1172 44" stroke="#3E4552" stroke-width="1.5" stroke-linecap="square"/>
+  <path d="M 28 276 L 28 292 L 44 292" stroke="#3E4552" stroke-width="1.5" stroke-linecap="square"/>
+  <path d="M 1156 292 L 1172 292 L 1172 276" stroke="#3E4552" stroke-width="1.5" stroke-linecap="square"/>
+
+  <!-- Top Telemetry Row -->
+  <circle cx="72" cy="60" r="4.5" fill="#F05A2B"/>
+  <text x="86" y="64" fill="#A6ACB8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.6">OPEN SOURCE · LOCAL-FIRST · ZERO WATERMARK · STRICT BYOK</text>
+  <text x="1136" y="64" text-anchor="end" fill="#6F7684" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1">TC 01:00:00:00  |  MANIFEST v1.0</text>
+
+  <!-- Main Title Block -->
+  <text x="64" y="136" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">Open AI Video Suite</text>
+  <text x="530" y="136" fill="#7D8594" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="400">by xixihhhh</text>
+
+  <text x="64" y="176" fill="#A6ACB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="400">Local-first tools for highlight clipping, short-drama direction &amp; e-commerce video.</text>
+
+  <!-- Right Spec Card -->
+  <rect x="920" y="92" width="216" height="92" rx="10" fill="#121417" stroke="#242830"/>
+  <text x="938" y="116" fill="#6F7684" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1">INTERCHANGE</text>
+  <text x="938" y="140" fill="#F3F4F6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="600">shot-manifest.json</text>
+  <text x="938" y="164" fill="#9AA1AE" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Desktop · CLI · MCP · Skills</text>
+
+  <!-- Pipeline Strip -->
+  <line x1="64" y1="248" x2="1136" y2="248" stroke="url(#rail-dark)" stroke-width="2" stroke-opacity="0.45"/>
+
+  <!-- Node 01: HotClip -->
+  <rect x="64" y="220" width="320" height="56" rx="10" fill="#121417" stroke="#2A2F3A"/>
+  <circle cx="88" cy="248" r="5" fill="#F05A2B"/>
+  <text x="104" y="244" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">01  HotClip</text>
+  <text x="104" y="263" fill="#8C93A2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">10-signal clipping · local ASR · 9:16</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 398 248 L 426 248 M 420 242 L 426 248 L 420 254" stroke="#5A6270" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 02: Dramake -->
+  <rect x="440" y="220" width="320" height="56" rx="10" fill="#121417" stroke="#2A2F3A"/>
+  <circle cx="464" cy="248" r="5" fill="#2DD4BF"/>
+  <text x="480" y="244" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">02  Dramake</text>
+  <text x="480" y="263" fill="#8C93A2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Storyboards · model routing · 4-gate QA</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 774 248 L 802 248 M 796 242 L 802 248 L 796 254" stroke="#5A6270" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Node 03: ClipForge -->
+  <rect x="816" y="220" width="320" height="56" rx="10" fill="#121417" stroke="#2A2F3A"/>
+  <circle cx="840" cy="248" r="5" fill="#60A5FA"/>
+  <text x="856" y="244" fill="#F3F4F6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">03  ClipForge</text>
+  <text x="856" y="263" fill="#8C93A2" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Product lock · N×M variants · NLE drafts</text>
+</svg>
