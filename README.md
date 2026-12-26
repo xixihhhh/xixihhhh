@@ -19,12 +19,12 @@
 </p>
 
 <p align="center">
-  Building open-source, local-first AI video tools for creators and coding agents.<br />
-  专注开源、本地优先、无水印的 AI 视频生产工具链。
+  Building open-source, local-first AI video tools, developer instruments, and zero-upload everyday apps.<br />
+  专注开源、本地优先、无水印的 AI 视频工具链、开发者工程工具与零上传日常效率应用。
 </p>
 
 <p align="center">
-  <a href="https://xixihhhh.github.io/"><strong>Suite Hub</strong></a>
+  <a href="https://xixihhhh.github.io/"><strong>Studio Hub</strong></a>
   &nbsp;·&nbsp;
   <a href="https://xixihhhh.github.io/zh.html">中文官网</a>
   &nbsp;·&nbsp;
@@ -33,6 +33,26 @@
   <a href="https://xixihhhh.github.io/hotclip/">HotClip</a>
   &nbsp;·&nbsp;
   <a href="https://xixihhhh.github.io/ai-short-drama-skill/">Dramake</a>
+</p>
+
+<p align="center">
+  <a href="https://xixihhhh.github.io/mcptape/">mcptape</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/muxgate/">MuxGate</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/uiproof/">uiproof</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/cutbridge/">CutBridge</a>
+  &nbsp;|&nbsp;
+  <a href="https://xixihhhh.github.io/cleanscan/">CleanScan</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/subhunter/">SubHunter</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/fapiaodesk/">FapiaoDesk</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/culldesk/">CullDesk</a>
+  &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/loopdeck/">LoopDeck</a>
 </p>
 
 ---
@@ -49,9 +69,36 @@ Three independent repositories covering highlight extraction, short-drama direct
 
 ---
 
+## AI Engineering & DevTools (2026)
+
+Four MIT-licensed `v0.2.0` developer instruments for MCP observability & security, async multimodal media routing, deterministic UI proof, and lossless NLE timeline conversion.
+
+| Project | Role & Capabilities | Quick Start & Surfaces | Live Status |
+| :--- | :--- | :--- | :--- |
+| **[mcptape](https://github.com/xixihhhh/mcptape)**<br />[Website ↗](https://xixihhhh.github.io/mcptape/) | **Token-Diet Proxy, Policy Firewall & CI VCR for MCP**<br />Schema compression & response spill, declarative argument firewall & rate limiter, multi-server stdio mux, chaos proxy, SHA-256 anti-rug-pull lock, SARIF 2.1.0 & live SSE DevTools UI. | `npx mcptape audit`<br />Zero-Dep Node CLI · SSE UI<br />GitHub Action · Skill | [![Stars](https://img.shields.io/github/stars/xixihhhh/mcptape?style=flat-square&label=stars&color=D97706)](https://github.com/xixihhhh/mcptape/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/mcptape?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/mcptape/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/mcptape?style=flat-square&color=374151)](https://github.com/xixihhhh/mcptape/blob/main/LICENSE) |
+| **[MuxGate](https://github.com/xixihhhh/muxgate)**<br />[Website ↗](https://xixihhhh.github.io/muxgate/) | **Async Multimodal Media Gateway for Video, Image & Audio**<br />Single ~8.2 MB static Go binary (`<10 MB` scratch Docker), SHA-256 dedup cache, `shot-manifest.json` batch engine, auto-mirror vault, HMAC-SHA256 webhooks, multi-project USD breakers & 4-tab SSE console. | `muxgate serve`<br />Static Go · Docker · OpenAPI<br />10-Tool MCP · TS/Py SDKs | [![Stars](https://img.shields.io/github/stars/xixihhhh/muxgate?style=flat-square&label=stars&color=059669)](https://github.com/xixihhhh/muxgate/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/muxgate?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/muxgate/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/muxgate?style=flat-square&color=374151)](https://github.com/xixihhhh/muxgate/blob/main/LICENSE) |
+| **[uiproof](https://github.com/xixihhhh/uiproof)**<br />[Website ↗](https://xixihhhh.github.io/uiproof/) | **Visual Verification, A11y Probes & Privacy Shield for Agents**<br />Multi-route interaction DSL, modal centering & z-index occlusion, WCAG 2.1 AA contrast & sticky-header Tab focus probes, local SHA-256 golden baselines, 3-mode offline Proof Studio & Post-PixelLeak PII redaction. | `npx uiproof check`<br />Chromium CLI · 3-Mode Studio<br />7-Tool MCP · GitHub Action | [![Stars](https://img.shields.io/github/stars/xixihhhh/uiproof?style=flat-square&label=stars&color=DC2626)](https://github.com/xixihhhh/uiproof/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/uiproof?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/uiproof/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/uiproof?style=flat-square&color=374151)](https://github.com/xixihhhh/uiproof/blob/main/LICENSE) |
+| **[CutBridge](https://github.com/xixihhhh/cutbridge)**<br />[Website ↗](https://xixihhhh.github.io/cutbridge/) | **Pandoc + `git diff` + Pre-Delivery Linter for Video Timelines**<br />Lossless bridge across CapCut/剪映, DaVinci Resolve FCPXML v1.10, Premiere, OTIO, CMX 3600 EDL & `shot-manifest.json`; keyframes/reels, 8-rule linter, FPS/9:16 transform, SRT/VTT/ASS inject & Cinema Studio UI. | `npx cutbridge convert`<br />Zero-Dep Node CLI · Studio UI<br />9-Tool MCP · Skill | [![Stars](https://img.shields.io/github/stars/xixihhhh/cutbridge?style=flat-square&label=stars&color=C2410C)](https://github.com/xixihhhh/cutbridge/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/cutbridge?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/cutbridge/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/cutbridge?style=flat-square&color=374151)](https://github.com/xixihhhh/cutbridge/blob/main/LICENSE) |
+
+---
+
+## Local-First Everyday Apps (Zero Cloud Upload)
+
+Five MIT-licensed `v0.1.0` offline browser studios + CLIs that run **100% in local RAM** with zero accounts, zero uploads, and bilingual EN / 简体中文 UI — replacing recurring paywall subscriptions.
+
+| App | Role & Subscription Replaced | Launch & CLI | Live Status |
+| :--- | :--- | :--- | :--- |
+| **[CleanScan · 净扫台](https://github.com/xixihhhh/cleanscan)**<br />[Live Offline App ↗](https://xixihhhh.github.io/cleanscan/) | **Offline Exam Handwriting Eraser & Contract Scanner**<br />Erases blue/red/pencil handwriting, removes phone shadows, flattens perspective, preserves red official seals, composes mistake A4 worksheets & exports lossless PDF. *(Replaces CamScanner / 扫描全能王 / 试卷宝)* | Zero-Install Web Studio<br />`npx cleanscan`<br />EN / 简体中文 | [![Stars](https://img.shields.io/github/stars/xixihhhh/cleanscan?style=flat-square&label=stars&color=DC2626)](https://github.com/xixihhhh/cleanscan/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/cleanscan?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/cleanscan/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/cleanscan?style=flat-square&color=374151)](https://github.com/xixihhhh/cleanscan/blob/main/LICENSE) |
+| **[SubHunter · 刺客猎手](https://github.com/xixihhhh/subhunter)**<br />[Live Offline App ↗](https://xixihhhh.github.io/subhunter/) | **Offline Subscription Assassin & Stealth Price-Hike Hunter**<br />Parses WeChat Pay, Alipay (GB18030) & global bank CSVs, cancels internal transfers/refunds, flags trial traps, price hikes & duplicate billing with cancel guides & redacted share cards. *(Replaces Rocket Money)* | Zero-Install Web Studio<br />`npx subhunter scan`<br />EN / 简体中文 | [![Stars](https://img.shields.io/github/stars/xixihhhh/subhunter?style=flat-square&label=stars&color=B91C1C)](https://github.com/xixihhhh/subhunter/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/subhunter?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/subhunter/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/subhunter?style=flat-square&color=374151)](https://github.com/xixihhhh/subhunter/blob/main/LICENSE) |
+| **[FapiaoDesk · 报销台](https://github.com/xixihhhh/fapiaodesk)**<br />[Live Offline App ↗](https://xixihhhh.github.io/fapiaodesk/) | **Offline Chinese E-Invoice (`数电票`) & Itinerary Workbench**<br />Parses XML/OFD/PDF invoices & DiDi itineraries with exact cent math, blocks cross-month 20-digit duplicates & tax-ID mismatches, solves DP budget combos, imposes A4 2-up/4-up PDF & 3-sheet `.xlsx`. *(Replaces WPS 发票助手)* | Zero-Install Web Studio<br />`npx fapiaodesk scan`<br />简体中文 / EN | [![Stars](https://img.shields.io/github/stars/xixihhhh/fapiaodesk?style=flat-square&label=stars&color=15803D)](https://github.com/xixihhhh/fapiaodesk/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/fapiaodesk?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/fapiaodesk/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/fapiaodesk?style=flat-square&color=374151)](https://github.com/xixihhhh/fapiaodesk/blob/main/LICENSE) |
+| **[CullDesk · 挑片台](https://github.com/xixihhhh/culldesk)**<br />[Live Offline App ↗](https://xixihhhh.github.io/culldesk/) | **Offline Burst Photo Culler & Synchronized 200% Eye Loupe**<br />64-bit dHash burst stacking, Laplacian/Tenengrad sharpness Crown Pick, synchronized 200%/400% multi-photo loupe, smart WebP/JPEG storage slimmer & Lightroom `.xmp` export. *(Replaces AfterShoot / Narrative Select)* | Zero-Install Web Studio<br />`npx culldesk scan`<br />EN / 简体中文 | [![Stars](https://img.shields.io/github/stars/xixihhhh/culldesk?style=flat-square&label=stars&color=D97706)](https://github.com/xixihhhh/culldesk/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/culldesk?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/culldesk/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/culldesk?style=flat-square&color=374151)](https://github.com/xixihhhh/culldesk/blob/main/LICENSE) |
+| **[LoopDeck · 扒练台](https://github.com/xixihhhh/loopdeck)**<br />[Live Offline App ↗](https://xixihhhh.github.io/loopdeck/) | **Offline Dance Mirror, 4-Fader Stem Mixer & A-B Tempo Deck**<br />60fps horizontal dance mirror + 3× zoom lock, 4-fader stem/mid-side vocal mixer, pitch-preserving auto step-up tempo trainer, 4-beat count-in metronome & colored section bookmarks. *(Replaces Moises.ai)* | Zero-Install Web Studio<br />`npx loopdeck`<br />EN / 简体中文 | [![Stars](https://img.shields.io/github/stars/xixihhhh/loopdeck?style=flat-square&label=stars&color=EA580C)](https://github.com/xixihhhh/loopdeck/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/loopdeck?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/loopdeck/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/loopdeck?style=flat-square&color=374151)](https://github.com/xixihhhh/loopdeck/blob/main/LICENSE) |
+
+---
+
 ## Connected by `shot-manifest.json` v1.0
 
-Use any tool standalone, or chain **`HotClip → Dramake → ClipForge`** through the versioned `shot-manifest.json` interchange contract: extract highlights from long footage in HotClip, expand and gate storyboards in Dramake, then batch-render product-locked variants and NLE drafts in ClipForge.
+Use any tool standalone, or chain **`HotClip → Dramake → ClipForge`** (with **`MuxGate`** for cached batch generation and **`CutBridge`** for cross-NLE conversion/linting) through the versioned `shot-manifest.json` interchange contract: extract highlights from long footage in HotClip, expand and gate storyboards in Dramake, then batch-render product-locked variants and NLE drafts in ClipForge.
 
 <p align="center">
   <picture>

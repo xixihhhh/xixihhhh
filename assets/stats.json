@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T10:39:16Z",
+  "updated_at": "2026-12-26T12:38:02Z",
   "totals": {
-    "stars": 2548,
-    "forks": 517,
-    "release_downloads": 41496,
+    "stars": 2549,
+    "forks": 518,
+    "release_downloads": 41608,
     "releases": 192
   },
   "repos": [
@@ -11,11 +11,11 @@
       "slug": "clipforge",
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
-      "stars": 1766,
-      "forks": 392,
+      "stars": 1767,
+      "forks": 393,
       "latest_release": "v0.13.2",
       "release_count": 127,
-      "release_downloads": 19750,
+      "release_downloads": 19813,
       "license": "AGPL-3.0"
     },
     {
@@ -26,7 +26,7 @@
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21500,
+      "release_downloads": 21547,
       "license": "AGPL-3.0"
     },
     {
@@ -37,7 +37,7 @@
       "forks": 22,
       "latest_release": "v1.2.0",
       "release_count": 11,
-      "release_downloads": 246,
+      "release_downloads": 248,
       "license": "MIT"
     }
   ]
