@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T14:21:07Z",
+  "updated_at": "2026-12-26T15:31:55Z",
   "totals": {
-    "stars": 2550,
+    "stars": 2551,
     "forks": 519,
-    "release_downloads": 41656,
+    "release_downloads": 41692,
     "releases": 192
   },
   "repos": [
@@ -16,7 +16,7 @@
       "forks": 394,
       "latest_release": "v0.13.2",
       "release_count": 127,
-      "release_downloads": 19834,
+      "release_downloads": 19835,
       "license": "AGPL-3.0"
     },
     {
@@ -24,11 +24,11 @@
       "repo": "xixihhhh/hotclip",
       "name": "HotClip",
       "category": "video-suite",
-      "stars": 623,
+      "stars": 624,
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21573,
+      "release_downloads": 21608,
       "license": "AGPL-3.0"
     },
     {
@@ -47,10 +47,10 @@
   "portfolio": {
     "totals": {
       "repos": 13,
-      "stars": 2550,
+      "stars": 2551,
       "forks": 519,
-      "releases": 219,
-      "release_downloads": 41793
+      "releases": 229,
+      "release_downloads": 41915
     },
     "repos": [
       {
@@ -62,7 +62,7 @@
         "forks": 394,
         "latest_release": "v0.13.2",
         "release_count": 127,
-        "release_downloads": 19834,
+        "release_downloads": 19835,
         "license": "AGPL-3.0"
       },
       {
@@ -70,11 +70,11 @@
         "repo": "xixihhhh/hotclip",
         "name": "HotClip",
         "category": "video-suite",
-        "stars": 623,
+        "stars": 624,
         "forks": 103,
         "latest_release": "v0.39.0",
         "release_count": 54,
-        "release_downloads": 21573,
+        "release_downloads": 21608,
         "license": "AGPL-3.0"
       },
       {
@@ -96,9 +96,9 @@
         "category": "devtools",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 3,
-        "release_downloads": 6,
+        "latest_release": "v0.3.0",
+        "release_count": 4,
+        "release_downloads": 10,
         "license": "MIT"
       },
       {
@@ -108,9 +108,9 @@
         "category": "devtools",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 3,
-        "release_downloads": 55,
+        "latest_release": "v0.3.0",
+        "release_count": 4,
+        "release_downloads": 77,
         "license": "MIT"
       },
       {
@@ -120,9 +120,9 @@
         "category": "devtools",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 3,
-        "release_downloads": 15,
+        "latest_release": "v0.3.0",
+        "release_count": 4,
+        "release_downloads": 21,
         "license": "MIT"
       },
       {
@@ -132,9 +132,9 @@
         "category": "devtools",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 1,
-        "release_downloads": 4,
+        "latest_release": "v0.3.0",
+        "release_count": 2,
+        "release_downloads": 8,
         "license": "MIT"
       },
       {
@@ -144,9 +144,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.3.0",
-        "release_count": 3,
-        "release_downloads": 12,
+        "latest_release": "v0.4.0",
+        "release_count": 4,
+        "release_downloads": 19,
         "license": "MIT"
       },
       {
@@ -156,9 +156,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.3.0",
-        "release_count": 3,
-        "release_downloads": 9,
+        "latest_release": "v0.4.0",
+        "release_count": 4,
+        "release_downloads": 21,
         "license": "MIT"
       },
       {
@@ -168,9 +168,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.3.0",
-        "release_count": 3,
-        "release_downloads": 6,
+        "latest_release": "v0.4.0",
+        "release_count": 4,
+        "release_downloads": 14,
         "license": "MIT"
       },
       {
@@ -180,9 +180,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.3.0",
-        "release_count": 3,
-        "release_downloads": 16,
+        "latest_release": "v0.4.0",
+        "release_count": 4,
+        "release_downloads": 23,
         "license": "MIT"
       },
       {
@@ -192,9 +192,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.3.0",
-        "release_count": 3,
-        "release_downloads": 12,
+        "latest_release": "v0.4.0",
+        "release_count": 4,
+        "release_downloads": 23,
         "license": "MIT"
       },
       {
@@ -204,9 +204,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
-        "release_downloads": 2,
+        "latest_release": "v0.3.0",
+        "release_count": 3,
+        "release_downloads": 7,
         "license": "MIT"
       }
     ]
