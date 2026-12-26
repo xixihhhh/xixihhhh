@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T15:31:55Z",
+  "updated_at": "2026-12-26T16:19:53Z",
   "totals": {
-    "stars": 2551,
+    "stars": 2552,
     "forks": 519,
-    "release_downloads": 41692,
+    "release_downloads": 41706,
     "releases": 192
   },
   "repos": [
@@ -12,7 +12,7 @@
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
       "category": "video-suite",
-      "stars": 1768,
+      "stars": 1769,
       "forks": 394,
       "latest_release": "v0.13.2",
       "release_count": 127,
@@ -28,7 +28,7 @@
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21608,
+      "release_downloads": 21622,
       "license": "AGPL-3.0"
     },
     {
@@ -46,11 +46,11 @@
   ],
   "portfolio": {
     "totals": {
-      "repos": 13,
-      "stars": 2551,
+      "repos": 15,
+      "stars": 2552,
       "forks": 519,
-      "releases": 229,
-      "release_downloads": 41915
+      "releases": 231,
+      "release_downloads": 41949
     },
     "repos": [
       {
@@ -58,7 +58,7 @@
         "repo": "xixihhhh/clipforge",
         "name": "ClipForge",
         "category": "video-suite",
-        "stars": 1768,
+        "stars": 1769,
         "forks": 394,
         "latest_release": "v0.13.2",
         "release_count": 127,
@@ -74,7 +74,7 @@
         "forks": 103,
         "latest_release": "v0.39.0",
         "release_count": 54,
-        "release_downloads": 21608,
+        "release_downloads": 21622,
         "license": "AGPL-3.0"
       },
       {
@@ -90,6 +90,30 @@
         "license": "MIT"
       },
       {
+        "slug": "nodereel",
+        "repo": "xixihhhh/nodereel",
+        "name": "NodeReel",
+        "category": "studios",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 0,
+        "license": "MIT"
+      },
+      {
+        "slug": "screenforge",
+        "repo": "xixihhhh/screenforge",
+        "name": "ScreenForge",
+        "category": "studios",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 2,
+        "license": "MIT"
+      },
+      {
         "slug": "mcptape",
         "repo": "xixihhhh/mcptape",
         "name": "mcptape",
@@ -98,7 +122,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 4,
-        "release_downloads": 10,
+        "release_downloads": 12,
         "license": "MIT"
       },
       {
@@ -110,7 +134,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 4,
-        "release_downloads": 77,
+        "release_downloads": 83,
         "license": "MIT"
       },
       {
@@ -122,7 +146,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 4,
-        "release_downloads": 21,
+        "release_downloads": 23,
         "license": "MIT"
       },
       {
@@ -134,7 +158,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 2,
-        "release_downloads": 8,
+        "release_downloads": 10,
         "license": "MIT"
       },
       {
@@ -146,7 +170,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 19,
+        "release_downloads": 20,
         "license": "MIT"
       },
       {
@@ -158,7 +182,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 21,
+        "release_downloads": 22,
         "license": "MIT"
       },
       {
@@ -170,7 +194,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 14,
+        "release_downloads": 15,
         "license": "MIT"
       },
       {
@@ -182,7 +206,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 23,
+        "release_downloads": 24,
         "license": "MIT"
       },
       {
@@ -194,7 +218,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 23,
+        "release_downloads": 24,
         "license": "MIT"
       },
       {
@@ -206,7 +230,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 3,
-        "release_downloads": 7,
+        "release_downloads": 8,
         "license": "MIT"
       }
     ]
