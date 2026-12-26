@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Fetch live GitHub metrics for the Open AI Video Suite & 12-repo Studio Portfolio.
+"""Fetch live GitHub metrics for the Open AI Video Suite & 13-repo Studio Portfolio.
 
-Read-only GitHub REST API queries for all 12 flagship repos:
+Read-only GitHub REST API queries for all 13 flagship repos:
   Video Suite (3):
     - xixihhhh/clipforge
     - xixihhhh/hotclip
@@ -11,19 +11,20 @@ Read-only GitHub REST API queries for all 12 flagship repos:
     - xixihhhh/muxgate
     - xixihhhh/uiproof
     - xixihhhh/cutbridge
-  Everyday Offline Apps (5):
+  Everyday Offline Apps (6):
     - xixihhhh/cleanscan
     - xixihhhh/subhunter
     - xixihhhh/fapiaodesk
     - xixihhhh/culldesk
     - xixihhhh/loopdeck
+    - xixihhhh/thumblab
 
 Outputs:
   - assets/stats.json
   - assets/suite-stats-dark.svg      (1200x180 — 3-repo Open AI Video Suite)
   - assets/suite-stats-light.svg     (1200x180 — 3-repo Open AI Video Suite)
-  - assets/portfolio-stats-dark.svg  (1200x110 — 12-repo Studio Portfolio Bar)
-  - assets/portfolio-stats-light.svg (1200x110 — 12-repo Studio Portfolio Bar)
+  - assets/portfolio-stats-dark.svg  (1200x110 — 13-repo Studio Portfolio Bar)
+  - assets/portfolio-stats-light.svg (1200x110 — 13-repo Studio Portfolio Bar)
 """
 
 from __future__ import annotations
@@ -141,6 +142,14 @@ PORTFOLIO_EXTRA_REPOS = [
         "category": "offline-apps",
         "accent_dark": "#FB923C",
         "accent_light": "#EA580C",
+    },
+    {
+        "slug": "thumblab",
+        "full_name": "xixihhhh/thumblab",
+        "display_name": "ThumbLab",
+        "category": "offline-apps",
+        "accent_dark": "#38BDF8",
+        "accent_light": "#0284C7",
     },
 ]
 
@@ -388,7 +397,7 @@ def render_svg(stats: Dict[str, Any], mode: str) -> str:
 
 
 def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) -> str:
-    """Render compact 1200x110 Studio Portfolio Telemetry Bar across all 12 flagship repos."""
+    """Render compact 1200x110 Studio Portfolio Telemetry Bar across all 13 flagship repos."""
     c = THEMES[mode]
     totals = portfolio["totals"]
     updated_date = updated_at[:10]
@@ -410,7 +419,7 @@ def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) 
     # Metric strip container: x=36..1164 (w=1128), y=46..98 (h=52)
     # 5 equal cells: 225.6px each -> x = 36, 262, 487, 713, 938
     cells = [
-        {"x": 36, "label": "FLAGSHIP REPOS", "value": total_repos, "dot": c["dot_repos"], "pill": "3+4+5"},
+        {"x": 36, "label": "FLAGSHIP REPOS", "value": total_repos, "dot": c["dot_repos"], "pill": "3+4+6"},
         {"x": 262, "label": "TOTAL STARS", "value": total_stars, "dot": c["dot_stars"], "pill": ""},
         {"x": 487, "label": "TOTAL FORKS", "value": total_forks, "dot": c["dot_forks"], "pill": ""},
         {"x": 713, "label": "TOTAL RELEASES", "value": total_releases, "dot": c["dot_releases"], "pill": ""},
@@ -466,8 +475,8 @@ def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) 
 
   <!-- Top Telemetry Row -->
   <circle cx="42" cy="24" r="3.5" fill="{c['tally']}"/>
-  <text x="53" y="27.5" fill="{c['ink_2']}" font-family="{mono}" font-size="10.5" font-weight="600" letter-spacing="1.4">STUDIO PORTFOLIO TELEMETRY · 12 FLAGSHIP REPOS</text>
-  <text x="1164" y="27.5" text-anchor="end" fill="{c['ink_3']}" font-family="{mono}" font-size="10.5" letter-spacing="0.8">3 VIDEO SUITE · 4 AI DEVTOOLS · 5 OFFLINE APPS  |  UPDATED {updated_date} UTC</text>
+  <text x="53" y="27.5" fill="{c['ink_2']}" font-family="{mono}" font-size="10.5" font-weight="600" letter-spacing="1.4">STUDIO PORTFOLIO TELEMETRY · 13 FLAGSHIP REPOS</text>
+  <text x="1164" y="27.5" text-anchor="end" fill="{c['ink_3']}" font-family="{mono}" font-size="10.5" letter-spacing="0.8">3 VIDEO SUITE · 4 AI DEVTOOLS · 6 OFFLINE APPS  |  UPDATED {updated_date} UTC</text>
   <line x1="36" y1="38" x2="1164" y2="38" stroke="{c['divider']}"/>
 
   <!-- 5-Metric Strip -->
@@ -507,7 +516,7 @@ def metrics_signature(payload: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate live GitHub suite & 12-repo portfolio stats JSON and SVGs")
+    parser = argparse.ArgumentParser(description="Generate live GitHub suite & 13-repo portfolio stats JSON and SVGs")
     parser.add_argument(
         "--skip-if-unchanged",
         action="store_true",
@@ -588,7 +597,7 @@ def main() -> int:
     print(
         f"[ok] Wrote stats.json & 4 SVGs — "
         f"suite(3): stars={suite_totals['stars']}, forks={suite_totals['forks']}, dl={suite_totals['release_downloads']} | "
-        f"portfolio(12): stars={portfolio_totals['stars']}, forks={portfolio_totals['forks']}, "
+        f"portfolio(13): stars={portfolio_totals['stars']}, forks={portfolio_totals['forks']}, "
         f"releases={portfolio_totals['releases']}, dl={portfolio_totals['release_downloads']}"
     )
     return 0

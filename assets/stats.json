@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T12:58:25Z",
+  "updated_at": "2026-12-26T13:39:37Z",
   "totals": {
     "stars": 2549,
     "forks": 518,
-    "release_downloads": 41612,
+    "release_downloads": 41625,
     "releases": 192
   },
   "repos": [
@@ -16,7 +16,7 @@
       "forks": 393,
       "latest_release": "v0.13.2",
       "release_count": 127,
-      "release_downloads": 19814,
+      "release_downloads": 19816,
       "license": "AGPL-3.0"
     },
     {
@@ -28,7 +28,7 @@
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21549,
+      "release_downloads": 21560,
       "license": "AGPL-3.0"
     },
     {
@@ -46,11 +46,11 @@
   ],
   "portfolio": {
     "totals": {
-      "repos": 12,
+      "repos": 13,
       "stars": 2549,
       "forks": 518,
-      "releases": 207,
-      "release_downloads": 41694
+      "releases": 213,
+      "release_downloads": 41754
     },
     "repos": [
       {
@@ -62,7 +62,7 @@
         "forks": 393,
         "latest_release": "v0.13.2",
         "release_count": 127,
-        "release_downloads": 19814,
+        "release_downloads": 19816,
         "license": "AGPL-3.0"
       },
       {
@@ -74,7 +74,7 @@
         "forks": 103,
         "latest_release": "v0.39.0",
         "release_count": 54,
-        "release_downloads": 21549,
+        "release_downloads": 21560,
         "license": "AGPL-3.0"
       },
       {
@@ -98,7 +98,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 3,
-        "release_downloads": 4,
+        "release_downloads": 5,
         "license": "MIT"
       },
       {
@@ -110,7 +110,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 3,
-        "release_downloads": 29,
+        "release_downloads": 55,
         "license": "MIT"
       },
       {
@@ -122,7 +122,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 3,
-        "release_downloads": 13,
+        "release_downloads": 14,
         "license": "MIT"
       },
       {
@@ -134,7 +134,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 1,
-        "release_downloads": 2,
+        "release_downloads": 3,
         "license": "MIT"
       },
       {
@@ -144,9 +144,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 6,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 9,
         "license": "MIT"
       },
       {
@@ -156,9 +156,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 6,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 9,
         "license": "MIT"
       },
       {
@@ -168,9 +168,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 4,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 6,
         "license": "MIT"
       },
       {
@@ -180,9 +180,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 10,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 16,
         "license": "MIT"
       },
       {
@@ -192,9 +192,21 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 12,
+        "license": "MIT"
+      },
+      {
+        "slug": "thumblab",
+        "repo": "xixihhhh/thumblab",
+        "name": "ThumbLab",
+        "category": "offline-apps",
+        "stars": 0,
+        "forks": 0,
         "latest_release": "v0.1.0",
         "release_count": 1,
-        "release_downloads": 8,
+        "release_downloads": 0,
         "license": "MIT"
       }
     ]
