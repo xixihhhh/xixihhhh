@@ -23,21 +23,25 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-stats-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-stats-light.svg" />
-      <img alt="Live Studio Portfolio Telemetry across all 13 flagship repositories (3 Video Suite, 4 AI DevTools, 6 Everyday Offline Apps)" src="./assets/portfolio-stats-light.svg" width="100%" />
+      <img alt="Live Studio Portfolio Telemetry across all 15 flagship repositories (2 Heavyweight Studios, 3 Video Suite, 4 AI DevTools, 6 Everyday Offline Apps)" src="./assets/portfolio-stats-light.svg" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  Building open-source, local-first AI video tools, developer instruments, and zero-upload everyday apps.<br />
-  专注开源、本地优先、无水印的 AI 视频工具链、开发者工程工具与零上传日常效率应用。
+  Building open-source, local-first AI creation studios, video tools, developer instruments, and zero-upload everyday apps.<br />
+  专注开源、本地优先、无水印的 AI 创作工作台、视频工具链、开发者工程工具与零上传日常效率应用。
 </p>
 
 <p align="center">
-  <a href="https://xixihhhh.github.io/"><strong>Studio Hub</strong></a>
+  <a href="https://xixihhhh.github.io/"><strong>Studio Hub (15 Repos)</strong></a>
   &nbsp;·&nbsp;
   <a href="https://xixihhhh.github.io/zh.html">中文官网</a>
+  &nbsp;|&nbsp;
+  <a href="https://xixihhhh.github.io/nodereel/"><strong>NodeReel</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://xixihhhh.github.io/screenforge/"><strong>ScreenForge</strong></a>
+  &nbsp;|&nbsp;
   <a href="https://xixihhhh.github.io/clipforge/">ClipForge</a>
   &nbsp;·&nbsp;
   <a href="https://xixihhhh.github.io/hotclip/">HotClip</a>
@@ -69,6 +73,17 @@
 
 ---
 
+## Heavyweight Local-First Studios (NEW · v0.1.0)
+
+Two MIT-licensed dual-mode creation studios — running **100% offline in browser RAM (`0 B` cloud upload)** or as **local SQLite + FFmpeg studio servers** with native **Homebrew Tap** (`brew install xixihhhh/tap/nodereel screenforge`), `FCPXML v1.10`, `shot-manifest.json` v1.0, and stdio MCP servers.
+
+| Studio | Role & Capabilities | Quick Start & Surfaces | Live Status |
+| :--- | :--- | :--- | :--- |
+| **[NodeReel](https://github.com/xixihhhh/nodereel)**<br />[Live Offline Studio ↗](https://xixihhhh.github.io/nodereel/) | **Local-First Multimodal Node Workflow OS (`v0.1.0`)**<br />Open-source Weavy / Flora × ComfyUI × n8n: 60fps infinite canvas, **42 production nodes** across 7 typed categories, **SQLite + SHA-256 CAS Cache** (`0ms · $0.00` downstream re-runs), 5 prebuilt templates, CSV × Variants Batch Matrix, local FFmpeg, `shot-manifest.json` v1.0 & `FCPXML v1.10` export. *(Replaces Weavy / Flora)* | `brew install xixihhhh/tap/nodereel`<br />`npx -y --package https://github.com/xixihhhh/nodereel/releases/download/v0.1.0/nodereel-0.1.0.tgz nodereel studio --port 4180`<br />Offline PWA · SQLite/SSE · 10-Tool MCP | [![Stars](https://img.shields.io/github/stars/xixihhhh/nodereel?style=flat-square&label=stars&color=D9441A)](https://github.com/xixihhhh/nodereel/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/nodereel?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/nodereel/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/nodereel?style=flat-square&color=374151)](https://github.com/xixihhhh/nodereel/blob/main/LICENSE) |
+| **[ScreenForge](https://github.com/xixihhhh/screenforge)**<br />[Live Offline Studio ↗](https://xixihhhh.github.io/screenforge/) | **Open-Source Cross-Platform Screen Studio (`v0.1.0`)**<br />120Hz 2nd-order **spring-physics auto-zoom** (4 presets, zero edge leaks, motion blur), true **5-track interactive NLE**, 1-click PCM RMS **Auto Silence Cut**, auto-shrinking Webcam PiP, Keystroke HUD (`⌘K`), 8 studio wallpapers, `FCPXML v1.10` & local **4K 60fps FFmpeg / 2-pass GIF** render queue. *(Replaces Screen Studio $229/yr)* | `brew install xixihhhh/tap/screenforge`<br />`npx -y --package https://github.com/xixihhhh/screenforge/releases/download/v0.1.0/screenforge-0.1.0.tgz screenforge studio --port 4190`<br />Offline PWA · SQLite/FFmpeg · 8-Tool MCP | [![Stars](https://img.shields.io/github/stars/xixihhhh/screenforge?style=flat-square&label=stars&color=1D4ED8)](https://github.com/xixihhhh/screenforge/stargazers)<br />[![Release](https://img.shields.io/github/v/release/xixihhhh/screenforge?style=flat-square&label=release&color=374151)](https://github.com/xixihhhh/screenforge/releases/latest)<br />[![License](https://img.shields.io/github/license/xixihhhh/screenforge?style=flat-square&color=374151)](https://github.com/xixihhhh/screenforge/blob/main/LICENSE) |
+
+---
+
 ## The Open AI Video Suite
 
 Three independent repositories covering highlight extraction, short-drama direction, and e-commerce short-video production — sharing one open interchange format (`shot-manifest.json` v1.0).
@@ -83,7 +98,7 @@ Three independent repositories covering highlight extraction, short-drama direct
 
 ## AI Engineering & DevTools (2026)
 
-Four MIT-licensed `v0.3.0` developer instruments for MCP config doctoring & security, async multimodal & OpenAI image routing, dual-theme/responsive Chromium visual proof, and rational NLE timeline conform/ripple — all installable via `brew install xixihhhh/tap/mcptape muxgate uiproof cutbridge`.
+Four MIT-licensed `v0.3.0` developer instruments for MCP config doctoring & security, async multimodal & OpenAI image routing, dual-theme/responsive Chromium visual proof, and rational NLE timeline conform/ripple — installable alongside `nodereel` & `screenforge` via `brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge`.
 
 | Project | Role & Capabilities | Quick Start & Surfaces | Live Status |
 | :--- | :--- | :--- | :--- |
@@ -111,7 +126,7 @@ Six MIT-licensed **offline installable PWA** browser studios + CLIs (`v0.4.0` / 
 
 ## Connected by `shot-manifest.json` v1.0
 
-Use any tool standalone, or chain **`HotClip → Dramake → ClipForge`** (with **`MuxGate`** for cached batch generation and **`CutBridge`** for cross-NLE conversion/conform/ripple) through the versioned `shot-manifest.json` interchange contract: extract highlights from long footage in HotClip, expand and gate storyboards in Dramake, then batch-render product-locked variants and NLE drafts in ClipForge.
+Use any tool standalone, or chain **`NodeReel` / `ScreenForge` / `HotClip → Dramake → ClipForge`** (with **`MuxGate`** for cached batch generation and **`CutBridge`** for cross-NLE conversion/conform/ripple) through the versioned `shot-manifest.json` interchange contract: extract highlights from long footage in HotClip, orchestrate 42-node pipelines in NodeReel or spring-zoom demos in ScreenForge, direct storyboards in Dramake, and batch-render product-locked variants and NLE drafts in ClipForge.
 
 <p align="center">
   <picture>
@@ -128,8 +143,8 @@ Use any tool standalone, or chain **`HotClip → Dramake → ClipForge`** (with 
 ### Desktop & CLI Install (macOS, Linux & Windows)
 
 ```bash
-# macOS & Linux — Install all 4 AI DevTools via Homebrew Tap
-brew install xixihhhh/tap/mcptape muxgate uiproof cutbridge
+# macOS & Linux — Install all 6 Studios & AI DevTools via Homebrew Tap
+brew install xixihhhh/tap/nodereel screenforge mcptape muxgate uiproof cutbridge
 
 # macOS (Apple Silicon) Desktop Apps via Homebrew Cask
 brew install --cask xixihhhh/tap/clipforge
@@ -148,6 +163,8 @@ All three repositories ship standard `SKILL.md` packages alongside native plugin
 
 ```bash
 # Install Agent Skills via skills.sh
+npx skills add xixihhhh/nodereel
+npx skills add xixihhhh/screenforge
 npx skills add xixihhhh/clipforge
 npx skills add xixihhhh/hotclip
 npx skills add xixihhhh/ai-short-drama-skill --skill dramake-en

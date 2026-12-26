@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Fetch live GitHub metrics for the Open AI Video Suite & 13-repo Studio Portfolio.
+"""Fetch live GitHub metrics for the Open AI Video Suite & 15-repo Studio Portfolio.
 
-Read-only GitHub REST API queries for all 13 flagship repos:
+Read-only GitHub REST API queries for all 15 flagship repos:
+  Heavyweight Studios (2):
+    - xixihhhh/nodereel
+    - xixihhhh/screenforge
   Video Suite (3):
     - xixihhhh/clipforge
     - xixihhhh/hotclip
@@ -23,8 +26,8 @@ Outputs:
   - assets/stats.json
   - assets/suite-stats-dark.svg      (1200x180 — 3-repo Open AI Video Suite)
   - assets/suite-stats-light.svg     (1200x180 — 3-repo Open AI Video Suite)
-  - assets/portfolio-stats-dark.svg  (1200x110 — 13-repo Studio Portfolio Bar)
-  - assets/portfolio-stats-light.svg (1200x110 — 13-repo Studio Portfolio Bar)
+  - assets/portfolio-stats-dark.svg  (1200x110 — 15-repo Studio Portfolio Bar)
+  - assets/portfolio-stats-light.svg (1200x110 — 15-repo Studio Portfolio Bar)
 """
 
 from __future__ import annotations
@@ -71,6 +74,22 @@ REPOS = [
 ]
 
 PORTFOLIO_EXTRA_REPOS = [
+    {
+        "slug": "nodereel",
+        "full_name": "xixihhhh/nodereel",
+        "display_name": "NodeReel",
+        "category": "studios",
+        "accent_dark": "#FF4D2E",
+        "accent_light": "#D9441A",
+    },
+    {
+        "slug": "screenforge",
+        "full_name": "xixihhhh/screenforge",
+        "display_name": "ScreenForge",
+        "category": "studios",
+        "accent_dark": "#3B82F6",
+        "accent_light": "#1D4ED8",
+    },
     {
         "slug": "mcptape",
         "full_name": "xixihhhh/mcptape",
@@ -397,7 +416,7 @@ def render_svg(stats: Dict[str, Any], mode: str) -> str:
 
 
 def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) -> str:
-    """Render compact 1200x110 Studio Portfolio Telemetry Bar across all 13 flagship repos."""
+    """Render compact 1200x110 Studio Portfolio Telemetry Bar across all 15 flagship repos."""
     c = THEMES[mode]
     totals = portfolio["totals"]
     updated_date = updated_at[:10]
@@ -419,7 +438,7 @@ def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) 
     # Metric strip container: x=36..1164 (w=1128), y=46..98 (h=52)
     # 5 equal cells: 225.6px each -> x = 36, 262, 487, 713, 938
     cells = [
-        {"x": 36, "label": "FLAGSHIP REPOS", "value": total_repos, "dot": c["dot_repos"], "pill": "3+4+6"},
+        {"x": 36, "label": "FLAGSHIP REPOS", "value": total_repos, "dot": c["dot_repos"], "pill": "2+3+4+6"},
         {"x": 262, "label": "TOTAL STARS", "value": total_stars, "dot": c["dot_stars"], "pill": ""},
         {"x": 487, "label": "TOTAL FORKS", "value": total_forks, "dot": c["dot_forks"], "pill": ""},
         {"x": 713, "label": "TOTAL RELEASES", "value": total_releases, "dot": c["dot_releases"], "pill": ""},
@@ -444,10 +463,10 @@ def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) 
         )
         if cell["pill"]:
             cell_nodes.append(
-                f'  <rect x="{cx + 60}" y="71" width="54" height="18" rx="4" fill="{c["pill_bg"]}" stroke="{c["pill_border"]}"/>'
+                f'  <rect x="{cx + 58}" y="71" width="66" height="18" rx="4" fill="{c["pill_bg"]}" stroke="{c["pill_border"]}"/>'
             )
             cell_nodes.append(
-                f'  <text x="{cx + 87}" y="83.5" text-anchor="middle" fill="{c["pill_text"]}" font-family="{mono}" font-size="9.5" font-weight="600">{cell["pill"]}</text>'
+                f'  <text x="{cx + 91}" y="83.5" text-anchor="middle" fill="{c["pill_text"]}" font-family="{mono}" font-size="9.5" font-weight="600">{cell["pill"]}</text>'
             )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none" role="img" aria-label="{html.escape(aria_label)}">
@@ -475,8 +494,8 @@ def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) 
 
   <!-- Top Telemetry Row -->
   <circle cx="42" cy="24" r="3.5" fill="{c['tally']}"/>
-  <text x="53" y="27.5" fill="{c['ink_2']}" font-family="{mono}" font-size="10.5" font-weight="600" letter-spacing="1.4">STUDIO PORTFOLIO TELEMETRY · 13 FLAGSHIP REPOS</text>
-  <text x="1164" y="27.5" text-anchor="end" fill="{c['ink_3']}" font-family="{mono}" font-size="10.5" letter-spacing="0.8">3 VIDEO SUITE · 4 AI DEVTOOLS · 6 OFFLINE APPS  |  UPDATED {updated_date} UTC</text>
+  <text x="53" y="27.5" fill="{c['ink_2']}" font-family="{mono}" font-size="10.5" font-weight="600" letter-spacing="1.4">STUDIO PORTFOLIO TELEMETRY · 15 FLAGSHIP REPOS</text>
+  <text x="1164" y="27.5" text-anchor="end" fill="{c['ink_3']}" font-family="{mono}" font-size="10.5" letter-spacing="0.8">2 STUDIOS · 3 VIDEO · 4 DEVTOOLS · 6 OFFLINE APPS  |  UPDATED {updated_date} UTC</text>
   <line x1="36" y1="38" x2="1164" y2="38" stroke="{c['divider']}"/>
 
   <!-- 5-Metric Strip -->
@@ -516,7 +535,7 @@ def metrics_signature(payload: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate live GitHub suite & 13-repo portfolio stats JSON and SVGs")
+    parser = argparse.ArgumentParser(description="Generate live GitHub suite & 15-repo portfolio stats JSON and SVGs")
     parser.add_argument(
         "--skip-if-unchanged",
         action="store_true",
@@ -597,7 +616,7 @@ def main() -> int:
     print(
         f"[ok] Wrote stats.json & 4 SVGs — "
         f"suite(3): stars={suite_totals['stars']}, forks={suite_totals['forks']}, dl={suite_totals['release_downloads']} | "
-        f"portfolio(13): stars={portfolio_totals['stars']}, forks={portfolio_totals['forks']}, "
+        f"portfolio({portfolio_totals['repos']}): stars={portfolio_totals['stars']}, forks={portfolio_totals['forks']}, "
         f"releases={portfolio_totals['releases']}, dl={portfolio_totals['release_downloads']}"
     )
     return 0
