@@ -1,4 +1,4 @@
-name: Update Live Suite Stats
+name: Update Live Suite & Portfolio Stats
 
 on:
   schedule:
@@ -32,12 +32,12 @@ jobs:
 
       - name: Commit and push if stats changed
         run: |
-          if git diff --quiet assets/stats.json assets/suite-stats-dark.svg assets/suite-stats-light.svg; then
+          if git diff --quiet assets/stats.json assets/suite-stats-dark.svg assets/suite-stats-light.svg assets/portfolio-stats-dark.svg assets/portfolio-stats-light.svg; then
             echo "No stat changes to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.json assets/suite-stats-dark.svg assets/suite-stats-light.svg
-          git commit -m "chore(stats): refresh live suite metrics"
+          git add assets/stats.json assets/suite-stats-dark.svg assets/suite-stats-light.svg assets/portfolio-stats-dark.svg assets/portfolio-stats-light.svg
+          git commit -m "chore(stats): refresh live suite and 12-repo portfolio metrics"
           git push

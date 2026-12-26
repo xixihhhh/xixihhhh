@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T12:38:02Z",
+  "updated_at": "2026-12-26T12:54:34Z",
   "totals": {
     "stars": 2549,
     "forks": 518,
-    "release_downloads": 41608,
+    "release_downloads": 41611,
     "releases": 192
   },
   "repos": [
@@ -11,28 +11,31 @@
       "slug": "clipforge",
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
+      "category": "video-suite",
       "stars": 1767,
       "forks": 393,
       "latest_release": "v0.13.2",
       "release_count": 127,
-      "release_downloads": 19813,
+      "release_downloads": 19814,
       "license": "AGPL-3.0"
     },
     {
       "slug": "hotclip",
       "repo": "xixihhhh/hotclip",
       "name": "HotClip",
+      "category": "video-suite",
       "stars": 623,
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21547,
+      "release_downloads": 21549,
       "license": "AGPL-3.0"
     },
     {
       "slug": "ai-short-drama-skill",
       "repo": "xixihhhh/ai-short-drama-skill",
       "name": "Dramake",
+      "category": "video-suite",
       "stars": 159,
       "forks": 22,
       "latest_release": "v1.2.0",
@@ -40,5 +43,160 @@
       "release_downloads": 248,
       "license": "MIT"
     }
-  ]
+  ],
+  "portfolio": {
+    "totals": {
+      "repos": 12,
+      "stars": 2549,
+      "forks": 518,
+      "releases": 207,
+      "release_downloads": 41693
+    },
+    "repos": [
+      {
+        "slug": "clipforge",
+        "repo": "xixihhhh/clipforge",
+        "name": "ClipForge",
+        "category": "video-suite",
+        "stars": 1767,
+        "forks": 393,
+        "latest_release": "v0.13.2",
+        "release_count": 127,
+        "release_downloads": 19814,
+        "license": "AGPL-3.0"
+      },
+      {
+        "slug": "hotclip",
+        "repo": "xixihhhh/hotclip",
+        "name": "HotClip",
+        "category": "video-suite",
+        "stars": 623,
+        "forks": 103,
+        "latest_release": "v0.39.0",
+        "release_count": 54,
+        "release_downloads": 21549,
+        "license": "AGPL-3.0"
+      },
+      {
+        "slug": "ai-short-drama-skill",
+        "repo": "xixihhhh/ai-short-drama-skill",
+        "name": "Dramake",
+        "category": "video-suite",
+        "stars": 159,
+        "forks": 22,
+        "latest_release": "v1.2.0",
+        "release_count": 11,
+        "release_downloads": 248,
+        "license": "MIT"
+      },
+      {
+        "slug": "mcptape",
+        "repo": "xixihhhh/mcptape",
+        "name": "mcptape",
+        "category": "devtools",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.2.0",
+        "release_count": 3,
+        "release_downloads": 4,
+        "license": "MIT"
+      },
+      {
+        "slug": "muxgate",
+        "repo": "xixihhhh/muxgate",
+        "name": "MuxGate",
+        "category": "devtools",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.2.0",
+        "release_count": 3,
+        "release_downloads": 29,
+        "license": "MIT"
+      },
+      {
+        "slug": "uiproof",
+        "repo": "xixihhhh/uiproof",
+        "name": "uiproof",
+        "category": "devtools",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.2.0",
+        "release_count": 3,
+        "release_downloads": 13,
+        "license": "MIT"
+      },
+      {
+        "slug": "cutbridge",
+        "repo": "xixihhhh/cutbridge",
+        "name": "CutBridge",
+        "category": "devtools",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.2.0",
+        "release_count": 1,
+        "release_downloads": 2,
+        "license": "MIT"
+      },
+      {
+        "slug": "cleanscan",
+        "repo": "xixihhhh/cleanscan",
+        "name": "CleanScan",
+        "category": "offline-apps",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 6,
+        "license": "MIT"
+      },
+      {
+        "slug": "subhunter",
+        "repo": "xixihhhh/subhunter",
+        "name": "SubHunter",
+        "category": "offline-apps",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 6,
+        "license": "MIT"
+      },
+      {
+        "slug": "fapiaodesk",
+        "repo": "xixihhhh/fapiaodesk",
+        "name": "FapiaoDesk",
+        "category": "offline-apps",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 4,
+        "license": "MIT"
+      },
+      {
+        "slug": "culldesk",
+        "repo": "xixihhhh/culldesk",
+        "name": "CullDesk",
+        "category": "offline-apps",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 10,
+        "license": "MIT"
+      },
+      {
+        "slug": "loopdeck",
+        "repo": "xixihhhh/loopdeck",
+        "name": "LoopDeck",
+        "category": "offline-apps",
+        "stars": 0,
+        "forks": 0,
+        "latest_release": "v0.1.0",
+        "release_count": 1,
+        "release_downloads": 8,
+        "license": "MIT"
+      }
+    ]
+  }
 }

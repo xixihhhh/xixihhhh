@@ -1,15 +1,29 @@
 #!/usr/bin/env python3
-"""Fetch live GitHub metrics for the Open AI Video Suite and generate dual-theme SVG cards.
+"""Fetch live GitHub metrics for the Open AI Video Suite & 12-repo Studio Portfolio.
 
-Read-only GitHub REST API queries for:
-  - xixihhhh/clipforge
-  - xixihhhh/hotclip
-  - xixihhhh/ai-short-drama-skill
+Read-only GitHub REST API queries for all 12 flagship repos:
+  Video Suite (3):
+    - xixihhhh/clipforge
+    - xixihhhh/hotclip
+    - xixihhhh/ai-short-drama-skill
+  AI DevTools (4):
+    - xixihhhh/mcptape
+    - xixihhhh/muxgate
+    - xixihhhh/uiproof
+    - xixihhhh/cutbridge
+  Everyday Offline Apps (5):
+    - xixihhhh/cleanscan
+    - xixihhhh/subhunter
+    - xixihhhh/fapiaodesk
+    - xixihhhh/culldesk
+    - xixihhhh/loopdeck
 
 Outputs:
   - assets/stats.json
-  - assets/suite-stats-dark.svg  (1200x180)
-  - assets/suite-stats-light.svg (1200x180)
+  - assets/suite-stats-dark.svg      (1200x180 — 3-repo Open AI Video Suite)
+  - assets/suite-stats-light.svg     (1200x180 — 3-repo Open AI Video Suite)
+  - assets/portfolio-stats-dark.svg  (1200x110 — 12-repo Studio Portfolio Bar)
+  - assets/portfolio-stats-light.svg (1200x110 — 12-repo Studio Portfolio Bar)
 """
 
 from __future__ import annotations
@@ -33,6 +47,7 @@ REPOS = [
         "slug": "clipforge",
         "full_name": "xixihhhh/clipforge",
         "display_name": "ClipForge",
+        "category": "video-suite",
         "accent_dark": "#60A5FA",
         "accent_light": "#1D4ED8",
     },
@@ -40,6 +55,7 @@ REPOS = [
         "slug": "hotclip",
         "full_name": "xixihhhh/hotclip",
         "display_name": "HotClip",
+        "category": "video-suite",
         "accent_dark": "#F05A2B",
         "accent_light": "#D9441A",
     },
@@ -47,8 +63,84 @@ REPOS = [
         "slug": "ai-short-drama-skill",
         "full_name": "xixihhhh/ai-short-drama-skill",
         "display_name": "Dramake",
+        "category": "video-suite",
         "accent_dark": "#2DD4BF",
         "accent_light": "#0F766E",
+    },
+]
+
+PORTFOLIO_EXTRA_REPOS = [
+    {
+        "slug": "mcptape",
+        "full_name": "xixihhhh/mcptape",
+        "display_name": "mcptape",
+        "category": "devtools",
+        "accent_dark": "#F59E0B",
+        "accent_light": "#D97706",
+    },
+    {
+        "slug": "muxgate",
+        "full_name": "xixihhhh/muxgate",
+        "display_name": "MuxGate",
+        "category": "devtools",
+        "accent_dark": "#34D399",
+        "accent_light": "#059669",
+    },
+    {
+        "slug": "uiproof",
+        "full_name": "xixihhhh/uiproof",
+        "display_name": "uiproof",
+        "category": "devtools",
+        "accent_dark": "#F87171",
+        "accent_light": "#DC2626",
+    },
+    {
+        "slug": "cutbridge",
+        "full_name": "xixihhhh/cutbridge",
+        "display_name": "CutBridge",
+        "category": "devtools",
+        "accent_dark": "#FB923C",
+        "accent_light": "#C2410C",
+    },
+    {
+        "slug": "cleanscan",
+        "full_name": "xixihhhh/cleanscan",
+        "display_name": "CleanScan",
+        "category": "offline-apps",
+        "accent_dark": "#F87171",
+        "accent_light": "#DC2626",
+    },
+    {
+        "slug": "subhunter",
+        "full_name": "xixihhhh/subhunter",
+        "display_name": "SubHunter",
+        "category": "offline-apps",
+        "accent_dark": "#EF4444",
+        "accent_light": "#B91C1C",
+    },
+    {
+        "slug": "fapiaodesk",
+        "full_name": "xixihhhh/fapiaodesk",
+        "display_name": "FapiaoDesk",
+        "category": "offline-apps",
+        "accent_dark": "#4ADE80",
+        "accent_light": "#15803D",
+    },
+    {
+        "slug": "culldesk",
+        "full_name": "xixihhhh/culldesk",
+        "display_name": "CullDesk",
+        "category": "offline-apps",
+        "accent_dark": "#FBBF24",
+        "accent_light": "#D97706",
+    },
+    {
+        "slug": "loopdeck",
+        "full_name": "xixihhhh/loopdeck",
+        "display_name": "LoopDeck",
+        "category": "offline-apps",
+        "accent_dark": "#FB923C",
+        "accent_light": "#EA580C",
     },
 ]
 
@@ -71,6 +163,11 @@ THEMES = {
         "tally": "#F05A2B",
         "glow": "#F05A2B",
         "glow_opacity": "0.12",
+        "dot_repos": "#60A5FA",
+        "dot_stars": "#F05A2B",
+        "dot_forks": "#2DD4BF",
+        "dot_releases": "#F59E0B",
+        "dot_downloads": "#34D399",
     },
     "light": {
         "bg": "#F7F6F2",
@@ -90,6 +187,11 @@ THEMES = {
         "tally": "#D9441A",
         "glow": "#D9441A",
         "glow_opacity": "0.08",
+        "dot_repos": "#1D4ED8",
+        "dot_stars": "#D9441A",
+        "dot_forks": "#0F766E",
+        "dot_releases": "#D97706",
+        "dot_downloads": "#059669",
     },
 }
 
@@ -97,7 +199,7 @@ THEMES = {
 def github_headers() -> Dict[str, str]:
     headers = {
         "Accept": "application/vnd.github+json",
-        "User-Agent": "xixihhhh-suite-stats/1.0",
+        "User-Agent": "xixihhhh-suite-stats/1.1",
         "X-GitHub-Api-Version": "2022-11-28",
     }
     token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -150,6 +252,7 @@ def collect_repo_stats(spec: Dict[str, str]) -> Dict[str, Any]:
         "slug": spec["slug"],
         "repo": full_name,
         "name": spec["display_name"],
+        "category": spec["category"],
         "stars": int(repo_data.get("stargazers_count") or 0),
         "forks": int(repo_data.get("forks_count") or 0),
         "latest_release": latest_tag,
@@ -284,7 +387,98 @@ def render_svg(stats: Dict[str, Any], mode: str) -> str:
 """
 
 
+def render_portfolio_svg(portfolio: Dict[str, Any], updated_at: str, mode: str) -> str:
+    """Render compact 1200x110 Studio Portfolio Telemetry Bar across all 12 flagship repos."""
+    c = THEMES[mode]
+    totals = portfolio["totals"]
+    updated_date = updated_at[:10]
+
+    mono = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+
+    total_repos = str(totals["repos"])
+    total_stars = format_num(totals["stars"])
+    total_forks = format_num(totals["forks"])
+    total_releases = format_num(totals["releases"])
+    total_dl = format_num(totals["release_downloads"])
+
+    aria_label = (
+        f"xixihhhh Studio Portfolio live telemetry across {total_repos} flagship repositories: "
+        f"{total_stars} total stars, {total_forks} total forks, {total_releases} releases, "
+        f"{total_dl} total downloads"
+    )
+
+    # Metric strip container: x=36..1164 (w=1128), y=46..98 (h=52)
+    # 5 equal cells: 225.6px each -> x = 36, 262, 487, 713, 938
+    cells = [
+        {"x": 36, "label": "FLAGSHIP REPOS", "value": total_repos, "dot": c["dot_repos"], "pill": "3+4+5"},
+        {"x": 262, "label": "TOTAL STARS", "value": total_stars, "dot": c["dot_stars"], "pill": ""},
+        {"x": 487, "label": "TOTAL FORKS", "value": total_forks, "dot": c["dot_forks"], "pill": ""},
+        {"x": 713, "label": "TOTAL RELEASES", "value": total_releases, "dot": c["dot_releases"], "pill": ""},
+        {"x": 938, "label": "TOTAL DOWNLOADS", "value": total_dl, "dot": c["dot_downloads"], "pill": ""},
+    ]
+
+    cell_nodes: List[str] = []
+    for idx, cell in enumerate(cells):
+        cx = cell["x"]
+        if idx > 0:
+            cell_nodes.append(
+                f'  <line x1="{cx}" y1="55" x2="{cx}" y2="89" stroke="{c["surface_inner_divider"]}"/>'
+            )
+        cell_nodes.append(
+            f'  <circle cx="{cx + 22}" cy="60.5" r="2.8" fill="{cell["dot"]}"/>'
+        )
+        cell_nodes.append(
+            f'  <text x="{cx + 31}" y="64" fill="{c["ink_3"]}" font-family="{mono}" font-size="9.5" font-weight="600" letter-spacing="0.9">{cell["label"]}</text>'
+        )
+        cell_nodes.append(
+            f'  <text x="{cx + 19}" y="87" fill="{c["ink"]}" font-family="{mono}" font-size="20" font-weight="700">{html.escape(cell["value"])}</text>'
+        )
+        if cell["pill"]:
+            cell_nodes.append(
+                f'  <rect x="{cx + 60}" y="71" width="54" height="18" rx="4" fill="{c["pill_bg"]}" stroke="{c["pill_border"]}"/>'
+            )
+            cell_nodes.append(
+                f'  <text x="{cx + 87}" y="83.5" text-anchor="middle" fill="{c["pill_text"]}" font-family="{mono}" font-size="9.5" font-weight="600">{cell["pill"]}</text>'
+            )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" fill="none" role="img" aria-label="{html.escape(aria_label)}">
+  <defs>
+    <pattern id="portfolio-grid-{mode}" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="{c['grid']}" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="portfolio-glow-{mode}" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 18) rotate(10) scale(340 90)">
+      <stop offset="0%" stop-color="{c['glow']}" stop-opacity="{c['glow_opacity']}"/>
+      <stop offset="100%" stop-color="{c['glow']}" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="110" rx="14" fill="{c['bg']}"/>
+  <rect width="1200" height="110" rx="14" fill="url(#portfolio-grid-{mode})"/>
+  <rect width="1200" height="110" rx="14" fill="url(#portfolio-glow-{mode})"/>
+  <rect x="0.5" y="0.5" width="1199" height="109" rx="13.5" stroke="{c['border']}"/>
+
+  <!-- Swiss Viewfinder Registration Marks -->
+  <path d="M 16 28 L 16 16 L 28 16" stroke="{c['reg_mark']}" stroke-width="1.3" stroke-linecap="square"/>
+  <path d="M 1172 16 L 1184 16 L 1184 28" stroke="{c['reg_mark']}" stroke-width="1.3" stroke-linecap="square"/>
+  <path d="M 16 82 L 16 94 L 28 94" stroke="{c['reg_mark']}" stroke-width="1.3" stroke-linecap="square"/>
+  <path d="M 1172 94 L 1184 94 L 1184 82" stroke="{c['reg_mark']}" stroke-width="1.3" stroke-linecap="square"/>
+
+  <!-- Top Telemetry Row -->
+  <circle cx="42" cy="24" r="3.5" fill="{c['tally']}"/>
+  <text x="53" y="27.5" fill="{c['ink_2']}" font-family="{mono}" font-size="10.5" font-weight="600" letter-spacing="1.4">STUDIO PORTFOLIO TELEMETRY · 12 FLAGSHIP REPOS</text>
+  <text x="1164" y="27.5" text-anchor="end" fill="{c['ink_3']}" font-family="{mono}" font-size="10.5" letter-spacing="0.8">3 VIDEO SUITE · 4 AI DEVTOOLS · 5 OFFLINE APPS  |  UPDATED {updated_date} UTC</text>
+  <line x1="36" y1="38" x2="1164" y2="38" stroke="{c['divider']}"/>
+
+  <!-- 5-Metric Strip -->
+  <rect x="36" y="46" width="1128" height="52" rx="9" fill="{c['surface']}" stroke="{c['surface_border']}"/>
+{chr(10).join(cell_nodes)}
+</svg>
+"""
+
+
 def metrics_signature(payload: Dict[str, Any]) -> Dict[str, Any]:
+    portfolio = payload.get("portfolio") or {}
     return {
         "totals": payload.get("totals"),
         "repos": [
@@ -297,11 +491,23 @@ def metrics_signature(payload: Dict[str, Any]) -> Dict[str, Any]:
             }
             for r in payload.get("repos", [])
         ],
+        "portfolio_totals": portfolio.get("totals"),
+        "portfolio_repos": [
+            {
+                "slug": r.get("slug"),
+                "stars": r.get("stars"),
+                "forks": r.get("forks"),
+                "latest_release": r.get("latest_release"),
+                "release_count": r.get("release_count"),
+                "release_downloads": r.get("release_downloads"),
+            }
+            for r in portfolio.get("repos", [])
+        ],
     }
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Generate live GitHub suite stats JSON and SVGs")
+    parser = argparse.ArgumentParser(description="Generate live GitHub suite & 12-repo portfolio stats JSON and SVGs")
     parser.add_argument(
         "--skip-if-unchanged",
         action="store_true",
@@ -310,51 +516,80 @@ def main() -> int:
     args = parser.parse_args()
 
     try:
-        repo_entries = [collect_repo_stats(spec) for spec in REPOS]
+        suite_entries = [collect_repo_stats(spec) for spec in REPOS]
+        extra_entries = [collect_repo_stats(spec) for spec in PORTFOLIO_EXTRA_REPOS]
     except urllib.error.URLError as exc:
         print(f"[error] GitHub API request failed: {exc}", file=sys.stderr)
         return 1
 
-    totals = {
-        "stars": sum(r["stars"] for r in repo_entries),
-        "forks": sum(r["forks"] for r in repo_entries),
-        "release_downloads": sum(r["release_downloads"] for r in repo_entries),
-        "releases": sum(r["release_count"] for r in repo_entries),
+    all_entries = suite_entries + extra_entries
+
+    suite_totals = {
+        "stars": sum(r["stars"] for r in suite_entries),
+        "forks": sum(r["forks"] for r in suite_entries),
+        "release_downloads": sum(r["release_downloads"] for r in suite_entries),
+        "releases": sum(r["release_count"] for r in suite_entries),
+    }
+
+    portfolio_totals = {
+        "repos": len(all_entries),
+        "stars": sum(r["stars"] for r in all_entries),
+        "forks": sum(r["forks"] for r in all_entries),
+        "releases": sum(r["release_count"] for r in all_entries),
+        "release_downloads": sum(r["release_downloads"] for r in all_entries),
     }
 
     now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    public_repos = [
-        {k: v for k, v in r.items() if not k.startswith("accent_")} for r in repo_entries
+    public_suite_repos = [
+        {k: v for k, v in r.items() if not k.startswith("accent_")} for r in suite_entries
     ]
+    public_portfolio_repos = [
+        {k: v for k, v in r.items() if not k.startswith("accent_")} for r in all_entries
+    ]
+    portfolio_payload = {
+        "totals": portfolio_totals,
+        "repos": public_portfolio_repos,
+    }
     stats_json = {
         "updated_at": now_iso,
-        "totals": totals,
-        "repos": public_repos,
+        "totals": suite_totals,
+        "repos": public_suite_repos,
+        "portfolio": portfolio_payload,
     }
     svg_context = {
         "updated_at": now_iso,
-        "totals": totals,
-        "repos": repo_entries,
+        "totals": suite_totals,
+        "repos": suite_entries,
     }
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     stats_path = ASSETS_DIR / "stats.json"
     dark_svg_path = ASSETS_DIR / "suite-stats-dark.svg"
     light_svg_path = ASSETS_DIR / "suite-stats-light.svg"
+    portfolio_dark_path = ASSETS_DIR / "portfolio-stats-dark.svg"
+    portfolio_light_path = ASSETS_DIR / "portfolio-stats-light.svg"
 
-    if args.skip_if_unchanged and stats_path.exists() and dark_svg_path.exists() and light_svg_path.exists():
+    all_outputs_exist = all(
+        p.exists()
+        for p in (stats_path, dark_svg_path, light_svg_path, portfolio_dark_path, portfolio_light_path)
+    )
+    if args.skip_if_unchanged and all_outputs_exist:
         existing = json.loads(stats_path.read_text(encoding="utf-8"))
         if metrics_signature(existing) == metrics_signature(stats_json):
-            print("[ok] Suite metrics unchanged; skipping rewrite.")
+            print("[ok] Suite & portfolio metrics unchanged; skipping rewrite.")
             return 0
 
     stats_path.write_text(json.dumps(stats_json, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     dark_svg_path.write_text(render_svg(svg_context, "dark"), encoding="utf-8")
     light_svg_path.write_text(render_svg(svg_context, "light"), encoding="utf-8")
+    portfolio_dark_path.write_text(render_portfolio_svg(portfolio_payload, now_iso, "dark"), encoding="utf-8")
+    portfolio_light_path.write_text(render_portfolio_svg(portfolio_payload, now_iso, "light"), encoding="utf-8")
 
     print(
-        f"[ok] Wrote stats.json & dual-theme SVGs: "
-        f"stars={totals['stars']}, forks={totals['forks']}, downloads={totals['release_downloads']}"
+        f"[ok] Wrote stats.json & 4 SVGs — "
+        f"suite(3): stars={suite_totals['stars']}, forks={suite_totals['forks']}, dl={suite_totals['release_downloads']} | "
+        f"portfolio(12): stars={portfolio_totals['stars']}, forks={portfolio_totals['forks']}, "
+        f"releases={portfolio_totals['releases']}, dl={portfolio_totals['release_downloads']}"
     )
     return 0
 

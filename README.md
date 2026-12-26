@@ -19,6 +19,16 @@
 </p>
 
 <p align="center">
+  <a href="https://xixihhhh.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-stats-light.svg" />
+      <img alt="Live Studio Portfolio Telemetry across all 12 flagship repositories (3 Video Suite, 4 AI DevTools, 5 Everyday Offline Apps)" src="./assets/portfolio-stats-light.svg" width="100%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   Building open-source, local-first AI video tools, developer instruments, and zero-upload everyday apps.<br />
   专注开源、本地优先、无水印的 AI 视频工具链、开发者工程工具与零上传日常效率应用。
 </p>
@@ -112,10 +122,13 @@ Use any tool standalone, or chain **`HotClip → Dramake → ClipForge`** (with 
 
 ## Quick Start for AI Agents & Creators
 
-### Desktop Install (macOS & Windows)
+### Desktop & CLI Install (macOS, Linux & Windows)
 
 ```bash
-# macOS (Apple Silicon) via Homebrew Cask
+# macOS & Linux CLI via Homebrew Formula
+brew install xixihhhh/tap/muxgate
+
+# macOS (Apple Silicon) Desktop Apps via Homebrew Cask
 brew install --cask xixihhhh/tap/clipforge
 brew install --cask xixihhhh/tap/hotclip
 ```
@@ -123,7 +136,7 @@ brew install --cask xixihhhh/tap/hotclip
 ```powershell
 # Windows via Scoop
 scoop bucket add xixihhhh https://github.com/xixihhhh/scoop-bucket
-scoop install xixihhhh/clipforge xixihhhh/hotclip
+scoop install xixihhhh/muxgate xixihhhh/clipforge xixihhhh/hotclip
 ```
 
 ### Coding Agents (Skills, Plugins & MCP)
