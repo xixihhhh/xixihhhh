@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T13:41:28Z",
+  "updated_at": "2026-12-26T14:21:07Z",
   "totals": {
-    "stars": 2549,
-    "forks": 518,
-    "release_downloads": 41626,
+    "stars": 2550,
+    "forks": 519,
+    "release_downloads": 41656,
     "releases": 192
   },
   "repos": [
@@ -12,11 +12,11 @@
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
       "category": "video-suite",
-      "stars": 1767,
-      "forks": 393,
+      "stars": 1768,
+      "forks": 394,
       "latest_release": "v0.13.2",
       "release_count": 127,
-      "release_downloads": 19816,
+      "release_downloads": 19834,
       "license": "AGPL-3.0"
     },
     {
@@ -28,7 +28,7 @@
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21561,
+      "release_downloads": 21573,
       "license": "AGPL-3.0"
     },
     {
@@ -47,10 +47,10 @@
   "portfolio": {
     "totals": {
       "repos": 13,
-      "stars": 2549,
-      "forks": 518,
-      "releases": 213,
-      "release_downloads": 41755
+      "stars": 2550,
+      "forks": 519,
+      "releases": 219,
+      "release_downloads": 41793
     },
     "repos": [
       {
@@ -58,11 +58,11 @@
         "repo": "xixihhhh/clipforge",
         "name": "ClipForge",
         "category": "video-suite",
-        "stars": 1767,
-        "forks": 393,
+        "stars": 1768,
+        "forks": 394,
         "latest_release": "v0.13.2",
         "release_count": 127,
-        "release_downloads": 19816,
+        "release_downloads": 19834,
         "license": "AGPL-3.0"
       },
       {
@@ -74,7 +74,7 @@
         "forks": 103,
         "latest_release": "v0.39.0",
         "release_count": 54,
-        "release_downloads": 21561,
+        "release_downloads": 21573,
         "license": "AGPL-3.0"
       },
       {
@@ -98,7 +98,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 3,
-        "release_downloads": 5,
+        "release_downloads": 6,
         "license": "MIT"
       },
       {
@@ -122,7 +122,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 3,
-        "release_downloads": 14,
+        "release_downloads": 15,
         "license": "MIT"
       },
       {
@@ -134,7 +134,7 @@
         "forks": 0,
         "latest_release": "v0.2.0",
         "release_count": 1,
-        "release_downloads": 3,
+        "release_downloads": 4,
         "license": "MIT"
       },
       {
@@ -144,9 +144,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
-        "release_downloads": 9,
+        "latest_release": "v0.3.0",
+        "release_count": 3,
+        "release_downloads": 12,
         "license": "MIT"
       },
       {
@@ -156,8 +156,8 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
+        "latest_release": "v0.3.0",
+        "release_count": 3,
         "release_downloads": 9,
         "license": "MIT"
       },
@@ -168,8 +168,8 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
+        "latest_release": "v0.3.0",
+        "release_count": 3,
         "release_downloads": 6,
         "license": "MIT"
       },
@@ -180,8 +180,8 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
+        "latest_release": "v0.3.0",
+        "release_count": 3,
         "release_downloads": 16,
         "license": "MIT"
       },
@@ -192,8 +192,8 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
+        "latest_release": "v0.3.0",
+        "release_count": 3,
         "release_downloads": 12,
         "license": "MIT"
       },
@@ -204,9 +204,9 @@
         "category": "offline-apps",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 0,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 2,
         "license": "MIT"
       }
     ]
