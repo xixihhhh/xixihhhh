@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T13:39:37Z",
+  "updated_at": "2026-12-26T13:41:28Z",
   "totals": {
     "stars": 2549,
     "forks": 518,
-    "release_downloads": 41625,
+    "release_downloads": 41626,
     "releases": 192
   },
   "repos": [
@@ -28,7 +28,7 @@
       "forks": 103,
       "latest_release": "v0.39.0",
       "release_count": 54,
-      "release_downloads": 21560,
+      "release_downloads": 21561,
       "license": "AGPL-3.0"
     },
     {
@@ -50,7 +50,7 @@
       "stars": 2549,
       "forks": 518,
       "releases": 213,
-      "release_downloads": 41754
+      "release_downloads": 41755
     },
     "repos": [
       {
@@ -74,7 +74,7 @@
         "forks": 103,
         "latest_release": "v0.39.0",
         "release_count": 54,
-        "release_downloads": 21560,
+        "release_downloads": 21561,
         "license": "AGPL-3.0"
       },
       {
