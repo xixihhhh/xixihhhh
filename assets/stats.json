@@ -1,32 +1,32 @@
 {
-  "updated_at": "2026-12-25T06:50:06Z",
+  "updated_at": "2026-12-26T10:39:16Z",
   "totals": {
-    "stars": 2533,
-    "forks": 514,
-    "release_downloads": 40749,
-    "releases": 189
+    "stars": 2548,
+    "forks": 517,
+    "release_downloads": 41496,
+    "releases": 192
   },
   "repos": [
     {
       "slug": "clipforge",
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
-      "stars": 1758,
+      "stars": 1766,
       "forks": 392,
-      "latest_release": "v0.13.1",
-      "release_count": 126,
-      "release_downloads": 19374,
+      "latest_release": "v0.13.2",
+      "release_count": 127,
+      "release_downloads": 19750,
       "license": "AGPL-3.0"
     },
     {
       "slug": "hotclip",
       "repo": "xixihhhh/hotclip",
       "name": "HotClip",
-      "stars": 616,
-      "forks": 102,
-      "latest_release": "v0.38.1",
-      "release_count": 53,
-      "release_downloads": 21134,
+      "stars": 623,
+      "forks": 103,
+      "latest_release": "v0.39.0",
+      "release_count": 54,
+      "release_downloads": 21500,
       "license": "AGPL-3.0"
     },
     {
@@ -34,10 +34,10 @@
       "repo": "xixihhhh/ai-short-drama-skill",
       "name": "Dramake",
       "stars": 159,
-      "forks": 20,
-      "latest_release": "v1.1.0",
-      "release_count": 10,
-      "release_downloads": 241,
+      "forks": 22,
+      "latest_release": "v1.2.0",
+      "release_count": 11,
+      "release_downloads": 246,
       "license": "MIT"
     }
   ]
