@@ -1,37 +1,71 @@
 name: Update Suite & Portfolio Stats
 
 on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  repository_dispatch:
+    types: [verify-profile-snapshot]
   schedule:
     # Every Monday at 04:00 UTC
     - cron: "0 4 * * 1"
   workflow_dispatch:
+    inputs:
+      refresh:
+        description: Fetch and publish new GitHub counts
+        type: boolean
+        default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
-  group: update-suite-stats
+  group: profile-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Verify this commit without refreshing live counts
+        run: python3 scripts/generate_suite_stats.py --check
+
   update-stats:
+    if: github.ref == 'refs/heads/master' && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh))
+    needs: verify
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
 
       - name: Fetch live GitHub stats and render SVGs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/generate_suite_stats.py --skip-if-unchanged
+        run: |
+          python3 scripts/generate_suite_stats.py --skip-if-unchanged
+          python3 scripts/generate_suite_stats.py --check
 
       - name: Commit and push if stats changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          set -euo pipefail
           if git diff --quiet assets/stats.json assets/suite-stats-dark.svg assets/suite-stats-light.svg assets/portfolio-stats-dark.svg assets/portfolio-stats-light.svg; then
             echo "No stat changes to commit."
             exit 0
@@ -40,4 +74,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats.json assets/suite-stats-dark.svg assets/suite-stats-light.svg assets/portfolio-stats-dark.svg assets/portfolio-stats-light.svg
           git commit -m "chore(stats): refresh live suite and studio portfolio metrics"
-          git push
+          git -c credential.helper= -c 'credential.https://github.com.helper=!gh auth git-credential' push origin HEAD:refs/heads/master
+          # A push using GITHUB_TOKEN does not start the normal push check.
+          gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=verify-profile-snapshot

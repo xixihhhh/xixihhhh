@@ -10,20 +10,20 @@ I build open-source tools for video production and for checking what software ag
 
 **[TaskProof](https://github.com/xixihhhh/taskproof)** · [中文演示](https://xixihhhh.github.io/taskproof/zh/)
 
-Two invitations show the same success message. Reload the workspace and check the saved role to find the one that granted admin access. Run the local checks with `taskproof demo`.
+Two invitations show the same success message. Reload the workspace and check the saved role to find the one that granted admin access. Run `taskproof demo`, then try the [external adapter](https://github.com/xixihhhh/taskproof/tree/v0.2.0/examples/cart) or [GitHub Action](https://github.com/xixihhhh/taskproof/blob/v0.2.0/README.md#github-action).
 
 **[RevCut](https://github.com/xixihhhh/revcut)** · [Guide / 改版指南](https://xixihhhh.github.io/zh/tools/revcut/)
 
-Compare an original edit, a revision and the approved language tracks. Find the lines that only moved and the ones that need new translation or voice approval.
+Compare an edit with its approved language tracks. Import supported timelines through CutBridge, review changed lines and export checked stems. The [600-take fixture](https://github.com/xixihhhh/revcut/releases/tag/v0.2.0) covers a 30-minute project.
 
 | Task | Project | First result |
 |---|---|---|
-| Make a product video · 商品短片 | [ClipForge](https://github.com/xixihhhh/clipforge) | [See a product photo become a short](https://xixihhhh.github.io/clipforge/en.html) |
-| Edit a livestream · 直播切片 | [HotClip](https://github.com/xixihhhh/hotclip) | [Preview a subtitled vertical clip](https://xixihhhh.github.io/hotclip/en.html) |
+| Make a product video · 商品短片 | [ClipForge](https://github.com/xixihhhh/clipforge) | [Review a portable video ZIP offline](https://xixihhhh.github.io/tools/clipforge/) |
+| Edit a livestream · 直播切片 | [HotClip](https://github.com/xixihhhh/hotclip) | [Match feedback to the right video and captions](https://xixihhhh.github.io/tools/hotclip/) |
 | Plan a short drama · 短剧预剪 | [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) | [Render a local rough cut](https://github.com/xixihhhh/ai-short-drama-skill/tree/main/examples/quick-try) |
-| Convert a timeline · 工程互转 | [CutBridge](https://github.com/xixihhhh/cutbridge) | [Inspect a timeline diff](https://xixihhhh.github.io/cutbridge/demo-diff.html) |
-| Reuse a node graph · 节点工作流 | [NodeReel](https://github.com/xixihhhh/nodereel) | [Try a template](https://xixihhhh.github.io/nodereel/) |
-| Edit a screen demo · 录屏运镜 | [ScreenForge](https://github.com/xixihhhh/screenforge) | [Move a zoom keyframe](https://xixihhhh.github.io/screenforge/) |
+| Convert a timeline · 工程互转 | [CutBridge](https://github.com/xixihhhh/cutbridge) | [Test an audio offset with verify-sync](https://github.com/xixihhhh/cutbridge/tree/v0.5.0/examples/verify-sync) |
+| Reuse a node graph · 节点工作流 | [NodeReel](https://github.com/xixihhhh/nodereel) | [Export a local MP4 and ZIP](https://xixihhhh.github.io/tools/nodereel/) |
+| Edit a screen demo · 录屏运镜 | [ScreenForge](https://github.com/xixihhhh/screenforge) | [Mask a region before zooming](https://xixihhhh.github.io/tools/screenforge/) |
 | Route media requests · 媒体网关 | [MuxGate](https://github.com/xixihhhh/muxgate) | [Start with the local dry run](https://xixihhhh.github.io/tools/muxgate/) |
 
 [Reproduce the jump-cut and timeline tests](https://xixihhhh.github.io/benchmarks/timeline-fidelity/) · [ScreenForge vs Screen Studio](https://xixihhhh.github.io/alternatives/screen-studio/) · [Offline walkthrough](https://xixihhhh.github.io/workflows/video-pipeline/)
@@ -56,6 +56,8 @@ taskproof demo
 ```
 
 [Homebrew · eight formulas and two Apple silicon casks](https://github.com/xixihhhh/homebrew-tap) · [Windows Scoop bucket](https://github.com/xixihhhh/scoop-bucket) · [Agent setup](https://xixihhhh.github.io/#agents)
+
+[17 plugins for Claude Code and Codex](https://github.com/xixihhhh/xixihhhh.github.io#install-one-plugin) · [中文安装说明](https://xixihhhh.github.io/zh.html#agents)
 
 Use the tagged release or a fully qualified package name. Check the file digest and platform before installing. Local examples and connected providers have different data flows. Review the project guide before enabling a paid service.
 

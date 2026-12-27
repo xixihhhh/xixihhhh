@@ -20,6 +20,7 @@ import html
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -237,8 +238,14 @@ def github_headers() -> Dict[str, str]:
 
 def api_get_json(url: str) -> Any:
     req = urllib.request.Request(url, headers=github_headers())
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                return json.load(resp)
+        except urllib.error.URLError as exc:
+            if attempt == 3 or (isinstance(exc, urllib.error.HTTPError) and exc.code < 500):
+                raise
+            time.sleep(2 ** attempt)
 
 
 def fetch_all_releases(full_name: str) -> List[Dict[str, Any]]:
@@ -545,18 +552,42 @@ def metrics_signature(payload: Dict[str, Any]) -> Dict[str, Any]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Generate live GitHub suite & portfolio stats JSON and SVGs")
     parser.add_argument(
+        "--check", action="store_true",
+        help="Verify the committed snapshot and all four images without network access or writes",
+    )
+    parser.add_argument(
         "--skip-if-unchanged",
         action="store_true",
         help="Do not rewrite files when numerical metrics and tags have not changed",
     )
     args = parser.parse_args()
 
-    try:
-        suite_entries = [collect_repo_stats(spec) for spec in REPOS]
-        extra_entries = [collect_repo_stats(spec) for spec in PORTFOLIO_EXTRA_REPOS]
-    except urllib.error.URLError as exc:
-        print(f"[error] GitHub API request failed: {exc}", file=sys.stderr)
-        return 1
+    if args.check:
+        saved = json.loads((ASSETS_DIR / "stats.json").read_text(encoding="utf-8"))
+        rows = saved["portfolio"]["repos"]
+        specs = REPOS + PORTFOLIO_EXTRA_REPOS
+        if len(rows) != len(specs):
+            raise ValueError("Unexpected portfolio size")
+        for row, spec in zip(rows, specs):
+            if (row["slug"], row["repo"], row["name"], row["category"]) != (
+                spec["slug"], spec["full_name"], spec["display_name"], spec["category"]
+            ):
+                raise ValueError(f"Unexpected repository in the snapshot for {spec['slug']}")
+            for key in ("stars", "forks", "release_count", "release_downloads"):
+                if type(row[key]) is not int or row[key] < 0:
+                    raise ValueError(f"Invalid {key} for {spec['slug']}")
+        suite_entries = [
+            {**row, "accent_dark": spec["accent_dark"], "accent_light": spec["accent_light"]}
+            for row, spec in zip(rows, REPOS)
+        ]
+        extra_entries = rows[len(REPOS):]
+    else:
+        try:
+            suite_entries = [collect_repo_stats(spec) for spec in REPOS]
+            extra_entries = [collect_repo_stats(spec) for spec in PORTFOLIO_EXTRA_REPOS]
+        except urllib.error.URLError as exc:
+            print(f"[error] GitHub API request failed: {exc}", file=sys.stderr)
+            return 1
 
     all_entries = suite_entries + extra_entries
 
@@ -575,7 +606,7 @@ def main() -> int:
         "release_downloads": sum(r["release_downloads"] for r in all_entries),
     }
 
-    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    now_iso = saved["updated_at"] if args.check else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     public_suite_repos = [
         {k: v for k, v in r.items() if not k.startswith("accent_")} for r in suite_entries
     ]
@@ -598,13 +629,27 @@ def main() -> int:
         "repos": suite_entries,
     }
 
-    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     stats_path = ASSETS_DIR / "stats.json"
     dark_svg_path = ASSETS_DIR / "suite-stats-dark.svg"
     light_svg_path = ASSETS_DIR / "suite-stats-light.svg"
     portfolio_dark_path = ASSETS_DIR / "portfolio-stats-dark.svg"
     portfolio_light_path = ASSETS_DIR / "portfolio-stats-light.svg"
 
+    if args.check:
+        datetime.strptime(now_iso, "%Y-%m-%dT%H:%M:%SZ")
+        if saved != stats_json:
+            raise ValueError("Incorrect totals or inconsistent suite and portfolio entries")
+        for theme, suite_file, portfolio_file in (
+            ("dark", dark_svg_path, portfolio_dark_path), ("light", light_svg_path, portfolio_light_path)
+        ):
+            if suite_file.read_text(encoding="utf-8") != render_svg(svg_context, theme):
+                raise ValueError(f"Outdated {suite_file.name}")
+            if portfolio_file.read_text(encoding="utf-8") != render_portfolio_svg(portfolio_payload, now_iso, theme):
+                raise ValueError(f"Outdated {portfolio_file.name}")
+        print(f"[ok] Verified {len(all_entries)} repositories, totals and four SVGs.")
+        return 0
+
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     all_outputs_exist = all(
         p.exists()
         for p in (stats_path, dark_svg_path, light_svg_path, portfolio_dark_path, portfolio_light_path)
