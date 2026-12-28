@@ -4,16 +4,18 @@
 
 **[用 15 秒试试 HotClip 审片挑战 · Try the review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html)**
 
-字幕里的站台号从 04 改成 07，旧版批准还能用吗？在浏览器里试一次，无需安装。换片源做下一期，见 [HotClip 两期交付案例](https://github.com/xixihhhh/hotclip/blob/v0.41.2/docs/recipes/README.md#无需模型的本地复跑)。
+字幕里的站台号从 04 改成 07，旧版批准还能用吗？在浏览器里试一次，无需安装。换片源做下一期，见 [HotClip 两期交付案例](https://github.com/xixihhhh/hotclip/blob/v0.42.0/docs/recipes/README.md#无需模型的本地复跑)。
+
+[《七号码头》60 秒成片与五步回执](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Watch the film and replay the edit](https://xixihhhh.github.io/workflows/e2e-delivery/) · [8 个免安装实测](https://xixihhhh.github.io/zh.html#proofs)
 
 ## Local video delivery · 从剪辑到交付
 
 | Tool | What to check · 验收重点 |
 |---|---|
-| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.41.2](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.2) | [Reuse the layout for episode two](https://xixihhhh.github.io/tools/hotclip/) · 同源校字锁剪点，换片源重新选段 |
-| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.15.1](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.1) | [Check a price change](https://xixihhhh.github.io/tools/clipforge/) · 改完字幕，再核对口播和画面里的旧价 |
-| [CutBridge](https://github.com/xixihhhh/cutbridge) · [v0.6.1](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1) | [Compare 13 ASWF OTIO samples](https://xixihhhh.github.io/cutbridge/otio-benchmark.html) · 看工程互转后丢了什么，单独核查缺片 |
-| [RevCut](https://github.com/xixihhhh/revcut) · [v0.3.0](https://github.com/xixihhhh/revcut/releases/tag/v0.3.0) | [Review a recut line by line](https://xixihhhh.github.io/tools/revcut/) · 找出需要重录的配音 |
+| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.42.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.42.0) | [Reuse the layout for episode two](https://xixihhhh.github.io/tools/hotclip/) · 复用品牌样式，同源校字锁剪点，换片源重新选段 |
+| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.16.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.16.0) | [Check a price change](https://xixihhhh.github.io/tools/clipforge/) · 核对口播里的旧价，换机后验证修改包和素材 |
+| [CutBridge](https://github.com/xixihhhh/cutbridge) · [v0.7.0](https://github.com/xixihhhh/cutbridge/releases/tag/v0.7.0) | [Compare 13 ASWF OTIO samples](https://xixihhhh.github.io/cutbridge/otio-benchmark.html) · [88 项兼容测试](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh)，单独核查缺片 |
+| [RevCut](https://github.com/xixihhhh/revcut) · [v0.3.0](https://github.com/xixihhhh/revcut/releases/tag/v0.3.0) | [Review a recut line by line](https://xixihhhh.github.io/tools/revcut/) · [试听三语闪避混音](https://xixihhhh.github.io/revcut/dub-review-demo.html?lang=zh) |
 | [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) · [v1.3.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0) | [Follow a line across two shots](https://xixihhhh.github.io/workflows/video-pipeline/) · 检查跨镜台词有没有被截断 |
 | [ScreenForge](https://github.com/xixihhhh/screenforge) · [v0.4.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0) | [Preview a screen recording](https://xixihhhh.github.io/tools/screenforge/) · 检查运镜、遮罩和人声响度 |
 
