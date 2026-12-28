@@ -1,43 +1,45 @@
 # xixihhhh Studio
 
-I build open-source tools for video production and for checking what software agents actually did.
+我做本地视频交付工具，帮你沿用上一期的栏目版式，也查清改版后哪些镜头、字幕和配音需要重审。
 
-我在做开源视频工具和智能体验证工具。从剪辑、改版到最后核对结果，都能从一个小样例开始。
+**[用 15 秒试试 HotClip 审片挑战 · Try the review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html)**
 
-[Try TaskProof](https://xixihhhh.github.io/taskproof/) · [Try RevCut](https://xixihhhh.github.io/revcut/) · [All 17 projects](https://xixihhhh.github.io/) · [中文工具目录](https://xixihhhh.github.io/zh.html)
+字幕里的站台号从 04 改成 07，旧版批准还能用吗？在浏览器里试一次，无需安装。换片源做下一期，见 [HotClip 两期交付案例](https://github.com/xixihhhh/hotclip/blob/v0.41.2/docs/recipes/README.md#无需模型的本地复跑)。
 
-## Core Ecosystem — Open Video & Agent Verification
+## Local video delivery · 从剪辑到交付
 
-**[TaskProof](https://github.com/xixihhhh/taskproof) · [v0.3.0](https://github.com/xixihhhh/taskproof/releases/tag/v0.3.0)** · [中文演示](https://xixihhhh.github.io/taskproof/zh/)
+| Tool | What to check · 验收重点 |
+|---|---|
+| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.41.2](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.2) | [Reuse the layout for episode two](https://xixihhhh.github.io/tools/hotclip/) · 同源校字锁剪点，换片源重新选段 |
+| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.15.1](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.1) | [Check a price change](https://xixihhhh.github.io/tools/clipforge/) · 改完字幕，再核对口播和画面里的旧价 |
+| [CutBridge](https://github.com/xixihhhh/cutbridge) · [v0.6.1](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.1) | [Compare 13 ASWF OTIO samples](https://xixihhhh.github.io/cutbridge/otio-benchmark.html) · 看工程互转后丢了什么，单独核查缺片 |
+| [RevCut](https://github.com/xixihhhh/revcut) · [v0.3.0](https://github.com/xixihhhh/revcut/releases/tag/v0.3.0) | [Review a recut line by line](https://xixihhhh.github.io/tools/revcut/) · 找出需要重录的配音 |
+| [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) · [v1.3.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0) | [Follow a line across two shots](https://xixihhhh.github.io/workflows/video-pipeline/) · 检查跨镜台词有没有被截断 |
+| [ScreenForge](https://github.com/xixihhhh/screenforge) · [v0.4.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0) | [Preview a screen recording](https://xixihhhh.github.io/tools/screenforge/) · 检查运镜、遮罩和人声响度 |
 
-Two invitations show the same success message. Reload the workspace to find the one that granted admin access. Try the [embeddable payment challenge](https://xixihhhh.github.io/taskproof/embed.html#en), run `taskproof demo` or connect an [external adapter](https://github.com/xixihhhh/taskproof/tree/v0.3.0/examples/cart) to the [GitHub Action](https://github.com/xixihhhh/taskproof/blob/v0.3.0/README.md#github-action).
+[中文工具目录](https://xixihhhh.github.io/zh.html) · [All 17 projects](https://xixihhhh.github.io/) · [Timeline tests](https://xixihhhh.github.io/benchmarks/timeline-fidelity/)
 
-**[RevCut](https://github.com/xixihhhh/revcut) · [v0.3.0](https://github.com/xixihhhh/revcut/releases/tag/v0.3.0)** · [改版指南](https://xixihhhh.github.io/zh/tools/revcut/)
+<details>
+<summary>Media workflows · 视频工作流</summary>
 
-Review a recut line by line. Keep approved takes, lower music and effects during speech, then send the edit back as FCPXML, OTIO or a shot manifest. [Try a line across two shots](https://xixihhhh.github.io/workflows/video-pipeline/).
+- [NodeReel](https://github.com/xixihhhh/nodereel) · [v0.4.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.4.0) · [Run a workflow on local media](https://xixihhhh.github.io/tools/nodereel/).
+- [MuxGate](https://github.com/xixihhhh/muxgate) · [v0.6.0](https://github.com/xixihhhh/muxgate/releases/tag/v0.6.0) · [Inspect a simulated job ledger](https://xixihhhh.github.io/tools/muxgate/).
 
-| Task | Project | First result |
-|---|---|---|
-| Make a product video · 商品短片 | [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.15.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.15.0) | [Remix three samples or connect OpenRouter](https://xixihhhh.github.io/tools/clipforge/) |
-| Edit a series · 栏目切片 | [HotClip](https://github.com/xixihhhh/hotclip) · [v0.41.1](https://github.com/xixihhhh/hotclip/releases/tag/v0.41.1) | [Try four recipes and correct captions with locked cuts](https://xixihhhh.github.io/tools/hotclip/) |
-| Plan a short drama · 跨集核对 | [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) · [v1.3.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.3.0) | [Trace the letter from one episode to the next](https://github.com/xixihhhh/ai-short-drama-skill/blob/v1.3.0/skills/dramake/references/en/episode-continuity.md) |
-| Convert a timeline · 工程互转 | [CutBridge](https://github.com/xixihhhh/cutbridge) · [v0.6.0](https://github.com/xixihhhh/cutbridge/releases/tag/v0.6.0) | [Export sync evidence and review markers](https://github.com/xixihhhh/cutbridge/tree/v0.6.0/examples/verify-sync) |
-| Run a media graph · 节点工作流 | [NodeReel](https://github.com/xixihhhh/nodereel) · [v0.4.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.4.0) | [Try four keyless templates including a ComfyUI bridge](https://xixihhhh.github.io/tools/nodereel/) |
-| Edit a screen demo · 录屏运镜 | [ScreenForge](https://github.com/xixihhhh/screenforge) · [v0.4.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.4.0) | [Check the H.264 encoder and voice level](https://xixihhhh.github.io/tools/screenforge/) |
-| Route media requests · 媒体网关 | [MuxGate](https://github.com/xixihhhh/muxgate) · [v0.6.0](https://github.com/xixihhhh/muxgate/releases/tag/v0.6.0) | [Pause new jobs and inspect the dry-run ledger](https://xixihhhh.github.io/tools/muxgate/) |
+</details>
 
-[Reproduce the jump-cut and timeline tests](https://xixihhhh.github.io/benchmarks/timeline-fidelity/) · [ScreenForge vs Screen Studio](https://xixihhhh.github.io/alternatives/screen-studio/) · [Offline walkthrough](https://xixihhhh.github.io/workflows/video-pipeline/)
+<details>
+<summary>Agent verification · 开发者验证工具</summary>
 
-## Engineering Tools
+- [TaskProof](https://github.com/xixihhhh/taskproof) · [v0.3.0](https://github.com/xixihhhh/taskproof/releases/tag/v0.3.0) · [Check the permission saved after an invitation](https://xixihhhh.github.io/tools/taskproof/).
+- [MCPTape](https://github.com/xixihhhh/mcptape) · [v0.4.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0) · [Audit a sample MCP configuration](https://xixihhhh.github.io/tools/mcptape/).
+- [UIProof](https://github.com/xixihhhh/uiproof) · [v0.4.0](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0) · [Compare layout shifts in light and dark themes](https://xixihhhh.github.io/tools/uiproof/).
 
-- [MCPTape](https://github.com/xixihhhh/mcptape) · [v0.4.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.4.0) · [Export OTLP spans and locate the first changed prefix byte](https://xixihhhh.github.io/tools/mcptape/).
-- [UIProof](https://github.com/xixihhhh/uiproof) · [v0.4.0](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.0) · [Compare light and dark themes and inspect layout shifts](https://xixihhhh.github.io/uiproof/assets/vitals-report.html).
+</details>
 
-## Labs — Offline Everyday Utilities
+<details>
+<summary>Labs · 六款日常离线工具</summary>
 
-Open a sample in the browser. Let the first load finish before trying offline mode.
-
-先用内置样例试用。首次加载并缓存完成后可断网操作，外部资源请求计数无法测量上传字节。
+Open a sample and let the first load finish before going offline. 首次加载并缓存完成后可断网试用。
 
 | Browser tool | Try it | Source |
 |---|---|---|
@@ -48,12 +50,9 @@ Open a sample in the browser. Let the first load finish before trying offline mo
 | LoopDeck · 扒练台 | [Snap loops to the beat and map a MIDI pedal](https://xixihhhh.github.io/loopdeck/) | [Code](https://github.com/xixihhhh/loopdeck) · [v0.5.0](https://github.com/xixihhhh/loopdeck/releases/tag/v0.5.0) |
 | ThumbLab · 封测实验室 | [Preview Twitch and YouTube Shorts overlays](https://xixihhhh.github.io/thumblab/) | [Code](https://github.com/xixihhhh/thumblab) · [v0.4.0](https://github.com/xixihhhh/thumblab/releases/tag/v0.4.0) |
 
-## Install and verify
+</details>
 
-```sh
-brew install xixihhhh/tap/taskproof
-taskproof demo
-```
+## Install and verify · 按需安装
 
 [Homebrew · eight formulas and two Apple silicon casks](https://github.com/xixihhhh/homebrew-tap) · [Windows Scoop bucket](https://github.com/xixihhhh/scoop-bucket) · [Agent setup](https://xixihhhh.github.io/#agents)
 

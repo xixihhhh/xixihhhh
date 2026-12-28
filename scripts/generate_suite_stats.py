@@ -19,6 +19,7 @@ import argparse
 import html
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -62,7 +63,7 @@ PORTFOLIO_EXTRA_REPOS = [
         "slug": "taskproof",
         "full_name": "xixihhhh/taskproof",
         "display_name": "TaskProof",
-        "category": "core",
+        "category": "engineering",
         "accent_dark": "#60A5FA",
         "accent_light": "#2452BD",
     },
@@ -568,6 +569,17 @@ def main() -> int:
         specs = REPOS + PORTFOLIO_EXTRA_REPOS
         if len(rows) != len(specs):
             raise ValueError("Unexpected portfolio size")
+        # Weekly counts may advance before a new release is promoted in the guides.
+        # Every displayed tag must still link to itself, once per project.
+        links = re.findall(
+            r"\[(v\d+\.\d+\.\d+)\]\(https://github\.com/xixihhhh/([\w-]+)/releases/tag/\1\)",
+            (ROOT / "README.md").read_text(encoding="utf-8"),
+        )
+        listed = [slug for _, slug in links]
+        if sorted(listed) != sorted(spec["slug"] for spec in specs):
+            raise ValueError("README release links must cover each project exactly once")
+        if listed[:6] != ["hotclip", "clipforge", "cutbridge", "revcut", "ai-short-drama-skill", "screenforge"]:
+            raise ValueError("Unexpected order for the six featured video tools")
         for row, spec in zip(rows, specs):
             if (row["slug"], row["repo"], row["name"], row["category"]) != (
                 spec["slug"], spec["full_name"], spec["display_name"], spec["category"]
@@ -646,7 +658,7 @@ def main() -> int:
                 raise ValueError(f"Outdated {suite_file.name}")
             if portfolio_file.read_text(encoding="utf-8") != render_portfolio_svg(portfolio_payload, now_iso, theme):
                 raise ValueError(f"Outdated {portfolio_file.name}")
-        print(f"[ok] Verified {len(all_entries)} repositories, totals and four SVGs.")
+        print(f"[ok] Verified {len(all_entries)} repositories, README release links, totals and four SVGs.")
         return 0
 
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
