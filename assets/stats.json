@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-28T12:55:18Z",
+  "updated_at": "2026-12-30T04:15:09Z",
   "totals": {
-    "stars": 2585,
-    "forks": 524,
-    "release_downloads": 43157,
-    "releases": 204
+    "stars": 2598,
+    "forks": 526,
+    "release_downloads": 44102,
+    "releases": 207
   },
   "repos": [
     {
@@ -12,11 +12,11 @@
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
       "category": "core",
-      "stars": 1789,
-      "forks": 396,
-      "latest_release": "v0.16.0",
-      "release_count": 132,
-      "release_downloads": 20571,
+      "stars": 1797,
+      "forks": 398,
+      "latest_release": "v0.17.0",
+      "release_count": 133,
+      "release_downloads": 21146,
       "license": "AGPL-3.0"
     },
     {
@@ -24,11 +24,11 @@
       "repo": "xixihhhh/hotclip",
       "name": "HotClip",
       "category": "core",
-      "stars": 634,
+      "stars": 635,
       "forks": 105,
-      "latest_release": "v0.42.0",
-      "release_count": 60,
-      "release_downloads": 22298,
+      "latest_release": "v0.42.1",
+      "release_count": 61,
+      "release_downloads": 22657,
       "license": "AGPL-3.0"
     },
     {
@@ -36,21 +36,21 @@
       "repo": "xixihhhh/ai-short-drama-skill",
       "name": "Dramake",
       "category": "core",
-      "stars": 162,
+      "stars": 166,
       "forks": 23,
-      "latest_release": "v1.3.0",
-      "release_count": 12,
-      "release_downloads": 288,
+      "latest_release": "v1.4.0",
+      "release_count": 13,
+      "release_downloads": 299,
       "license": "MIT"
     }
   ],
   "portfolio": {
     "totals": {
       "repos": 17,
-      "stars": 2587,
-      "forks": 524,
-      "releases": 271,
-      "release_downloads": 44446
+      "stars": 2603,
+      "forks": 527,
+      "releases": 275,
+      "release_downloads": 45484
     },
     "repos": [
       {
@@ -58,11 +58,11 @@
         "repo": "xixihhhh/clipforge",
         "name": "ClipForge",
         "category": "core",
-        "stars": 1789,
-        "forks": 396,
-        "latest_release": "v0.16.0",
-        "release_count": 132,
-        "release_downloads": 20571,
+        "stars": 1797,
+        "forks": 398,
+        "latest_release": "v0.17.0",
+        "release_count": 133,
+        "release_downloads": 21146,
         "license": "AGPL-3.0"
       },
       {
@@ -70,11 +70,11 @@
         "repo": "xixihhhh/hotclip",
         "name": "HotClip",
         "category": "core",
-        "stars": 634,
+        "stars": 635,
         "forks": 105,
-        "latest_release": "v0.42.0",
-        "release_count": 60,
-        "release_downloads": 22298,
+        "latest_release": "v0.42.1",
+        "release_count": 61,
+        "release_downloads": 22657,
         "license": "AGPL-3.0"
       },
       {
@@ -82,11 +82,11 @@
         "repo": "xixihhhh/ai-short-drama-skill",
         "name": "Dramake",
         "category": "core",
-        "stars": 162,
+        "stars": 166,
         "forks": 23,
-        "latest_release": "v1.3.0",
-        "release_count": 12,
-        "release_downloads": 288,
+        "latest_release": "v1.4.0",
+        "release_count": 13,
+        "release_downloads": 299,
         "license": "MIT"
       },
       {
@@ -98,7 +98,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 3,
-        "release_downloads": 86,
+        "release_downloads": 92,
         "license": "MIT"
       },
       {
@@ -106,11 +106,11 @@
         "repo": "xixihhhh/revcut",
         "name": "RevCut",
         "category": "core",
-        "stars": 0,
+        "stars": 1,
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 3,
-        "release_downloads": 81,
+        "release_downloads": 90,
         "license": "MIT"
       },
       {
@@ -122,7 +122,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 65,
+        "release_downloads": 71,
         "license": "MIT"
       },
       {
@@ -130,11 +130,11 @@
         "repo": "xixihhhh/screenforge",
         "name": "ScreenForge",
         "category": "core",
-        "stars": 0,
+        "stars": 1,
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 81,
+        "release_downloads": 88,
         "license": "MIT"
       },
       {
@@ -146,7 +146,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 5,
-        "release_downloads": 66,
+        "release_downloads": 74,
         "license": "MIT"
       },
       {
@@ -158,7 +158,7 @@
         "forks": 0,
         "latest_release": "v0.6.0",
         "release_count": 7,
-        "release_downloads": 304,
+        "release_downloads": 313,
         "license": "MIT"
       },
       {
@@ -170,7 +170,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 5,
-        "release_downloads": 96,
+        "release_downloads": 103,
         "license": "MIT"
       },
       {
@@ -178,11 +178,11 @@
         "repo": "xixihhhh/cutbridge",
         "name": "CutBridge",
         "category": "core",
-        "stars": 1,
+        "stars": 2,
         "forks": 0,
-        "latest_release": "v0.7.0",
-        "release_count": 7,
-        "release_downloads": 100,
+        "latest_release": "v0.7.1",
+        "release_count": 8,
+        "release_downloads": 113,
         "license": "MIT"
       },
       {
@@ -194,7 +194,7 @@
         "forks": 0,
         "latest_release": "v0.5.0",
         "release_count": 5,
-        "release_downloads": 71,
+        "release_downloads": 75,
         "license": "MIT"
       },
       {
@@ -203,10 +203,10 @@
         "name": "SubHunter",
         "category": "labs",
         "stars": 0,
-        "forks": 0,
+        "forks": 1,
         "latest_release": "v0.5.0",
         "release_count": 5,
-        "release_downloads": 74,
+        "release_downloads": 79,
         "license": "MIT"
       },
       {
@@ -218,7 +218,7 @@
         "forks": 0,
         "latest_release": "v0.5.0",
         "release_count": 5,
-        "release_downloads": 52,
+        "release_downloads": 55,
         "license": "MIT"
       },
       {
@@ -230,7 +230,7 @@
         "forks": 0,
         "latest_release": "v0.5.0",
         "release_count": 5,
-        "release_downloads": 85,
+        "release_downloads": 92,
         "license": "MIT"
       },
       {
@@ -242,7 +242,7 @@
         "forks": 0,
         "latest_release": "v0.5.0",
         "release_count": 5,
-        "release_downloads": 77,
+        "release_downloads": 82,
         "license": "MIT"
       },
       {
@@ -254,7 +254,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 51,
+        "release_downloads": 55,
         "license": "MIT"
       }
     ]
