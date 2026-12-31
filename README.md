@@ -4,7 +4,7 @@
 
 **[用 15 秒试试 HotClip 审片挑战 · Try the review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html)**
 
-字幕里的站台号从 04 改成 07，旧版批准还能用吗？在浏览器里试一次，无需安装。换片源做下一期，见 [HotClip 两期交付案例](https://github.com/xixihhhh/hotclip/blob/v0.43.0/docs/recipes/README.md#无需模型的本地复跑)。
+字幕里的站台号从 04 改成 07，旧版批准还能用吗？在浏览器里试一次，无需安装。换片源做下一期，见 [HotClip 两期交付案例](https://github.com/xixihhhh/hotclip/blob/v0.43.1/docs/recipes/README.md#无需模型的本地复跑)。
 
 [《七号码头》60 秒成片与五步回执](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Watch the film and replay the edit](https://xixihhhh.github.io/workflows/e2e-delivery/) · [8 个免安装实测](https://xixihhhh.github.io/zh.html#proofs)
 
@@ -12,11 +12,11 @@
 
 | Tool | What to check · 验收重点 |
 |---|---|
-| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.43.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.0) | [Reuse the layout for episode two](https://xixihhhh.github.io/tools/hotclip/) · 双语字幕光学断行与 CPS 校对，两遍 EBU R128 响度母带与人声包络 BGM 自动避让 |
-| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.18.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.18.0) | [Check a price change & export QC](https://xixihhhh.github.io/tools/clipforge/) · 本地 FFmpeg 出片硬质检，直出 OTIO/FCPXML/Premiere 工程包，零外网 Provider 离线沙箱预检 |
+| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.43.1](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.1) | [Reuse the layout for episode two](https://xixihhhh.github.io/tools/hotclip/) · 双语字幕光学断行与两遍 EBU R128 响度母带，硅基流动预设升级 DeepSeek-V4-Flash（不覆盖自定义配置） |
+| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.19.0](https://github.com/xixihhhh/clipforge/releases/tag/v0.19.0) | [Check a price change & export QC](https://xixihhhh.github.io/tools/clipforge/) · 2026-12 一线视频模型全接（Seedance 2.6 / MAGI-2.5 & 2 / Muse Video 2 / Wan 3.0 / Veo 3.1 / Vidu Q3 / LTX-2）、Sora 退役本地拦截、FFmpeg 出片硬质检与 NLE 工程直出 |
 | [CutBridge](https://github.com/xixihhhh/cutbridge) · [v0.8.0](https://github.com/xixihhhh/cutbridge/releases/tag/v0.8.0) | [Zero-upload browser inspector](https://xixihhhh.github.io/cutbridge/inspector.html) · 零上传拖拽诊断台与显式工程修补，`cutbridge repair` 展平嵌套/分轨/校准同步，另有 [13 组 OTIO 样本](https://xixihhhh.github.io/cutbridge/otio-benchmark.html)与 [88 例矩阵](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh) |
 | [RevCut](https://github.com/xixihhhh/revcut) · [v0.4.0](https://github.com/xixihhhh/revcut/releases/tag/v0.4.0) | [Isochronous dub-fit preview](https://xixihhhh.github.io/revcut/dub-review-demo.html#dub-fit) · 多语言配音时长拟合与绿/黄/红分级无变调对齐，[三语闪避混音审听](https://xixihhhh.github.io/revcut/dub-review-demo.html?lang=zh) |
-| [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) · [v1.5.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.5.0) | [Interactive animatic lab](https://xixihhhh.github.io/ai-short-drama-skill/animatic-lab.html) · 可播放离线动态分镜故事板与多模型分层预算拆镜，另有[两集连续性靶场](https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=zh) |
+| [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) · [v1.6.0](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.6.0) | [Interactive animatic lab](https://xixihhhh.github.io/ai-short-drama-skill/animatic-lab.html) · 11 套 2026-12 一线模型预设（含 MAGI-2.5/2、Muse Video 2、Veo 3.1、Vidu Q3、LTX-2）与 Sora 退役拦截、动态分镜与分层预算拆镜，另有[两集连续性靶场](https://xixihhhh.github.io/ai-short-drama-skill/continuity-lab.html?lang=zh) |
 | [ScreenForge](https://github.com/xixihhhh/screenforge) · [v0.5.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.5.0) | [Studio bezels, 3D tilt & keystroke HUD](https://xixihhhh.github.io/tools/screenforge/) · macOS/浏览器/手机三套设备边框、速度联动轻 3D 透视倾斜与快捷键 HUD 叠加 |
 
 [中文工具目录](https://xixihhhh.github.io/zh.html) · [All 17 projects](https://xixihhhh.github.io/) · [Timeline tests](https://xixihhhh.github.io/benchmarks/timeline-fidelity/)
@@ -24,8 +24,8 @@
 <details>
 <summary>Media workflows · 视频工作流</summary>
 
-- [NodeReel](https://github.com/xixihhhh/nodereel) · [v0.5.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.5.0) · [Batch sweep, flamegraph & portable `.nodereel.zip` pack](https://xixihhhh.github.io/tools/nodereel/).
-- [MuxGate](https://github.com/xixihhhh/muxgate) · [v0.6.0](https://github.com/xixihhhh/muxgate/releases/tag/v0.6.0) · [Inspect a simulated job ledger](https://xixihhhh.github.io/tools/muxgate/).
+- [NodeReel](https://github.com/xixihhhh/nodereel) · [v0.6.0](https://github.com/xixihhhh/nodereel/releases/tag/v0.6.0) · [2026-12 model catalog, ComfyUI LTX-2/Wan 2.6+ presets, batch sweep & `.nodereel.zip` pack](https://xixihhhh.github.io/tools/nodereel/).
+- [MuxGate](https://github.com/xixihhhh/muxgate) · [v0.7.0](https://github.com/xixihhhh/muxgate/releases/tag/v0.7.0) · [42-model 2026-12 pricing catalog with Sora deprecation guards & simulated ledger](https://xixihhhh.github.io/tools/muxgate/).
 
 </details>
 
