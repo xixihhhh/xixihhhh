@@ -124,6 +124,22 @@ PORTFOLIO_EXTRA_REPOS = [
         "accent_light": "#C2410C",
     },
     {
+        "slug": "cutstudio",
+        "full_name": "xixihhhh/cutstudio",
+        "display_name": "CutStudio",
+        "category": "core",
+        "accent_dark": "#818CF8",
+        "accent_light": "#4338CA",
+    },
+    {
+        "slug": "beatdeck",
+        "full_name": "xixihhhh/beatdeck",
+        "display_name": "BeatDeck",
+        "category": "core",
+        "accent_dark": "#F43F5E",
+        "accent_light": "#BE123C",
+    },
+    {
         "slug": "cleanscan",
         "full_name": "xixihhhh/cleanscan",
         "display_name": "CleanScan",
