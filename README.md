@@ -1,29 +1,29 @@
 # xixihhhh Studio
 
-我做本地视频交付工具，帮你沿用上一期的栏目版式，也查清改版后哪些镜头、字幕和配音需要重审。
+我做本地优先的开源视频制作、3D 产品发布、本地配音与多机位导播工具，全部免上传、零云端锁死，并面向 Claude Code / Codex 提供全标注 MCP 工具集。
 
-**[用 15 秒试试 HotClip 审片挑战 · Try the review challenge](https://xixihhhh.github.io/hotclip/review-challenge.html)** · **[打开 CutStudio 统一制片总台](https://xixihhhh.github.io/cutstudio/)** · **[打开 BeatDeck 音频卡点动效引擎](https://xixihhhh.github.io/beatdeck/zh/)**
+**[打开 CutStudio v1.0 WebGPU 4K 非编](https://xixihhhh.github.io/cutstudio/zh/)** · **[打开 DubForge 本地配音工作站](https://xixihhhh.github.io/dubforge/zh/)** · **[打开 OrbitReel 3D 发布台](https://xixihhhh.github.io/orbitreel/zh/)** · **[打开 HotClip v0.44 多机位导播](https://xixihhhh.github.io/hotclip/zh/multicam-studio.html)** · **[打开 BeatDeck v0.2 卡点动效](https://xixihhhh.github.io/beatdeck/zh/)** · **[查阅 MCPTape v0.7 安全公开榜](https://xixihhhh.github.io/mcptape/leaderboard.html)**
 
-字幕里的站台号从 04 改成 07，旧版批准还能用吗？在浏览器里试一次，无需安装。换片源做下一期，见 [HotClip 两期交付案例](https://github.com/xixihhhh/hotclip/blob/v0.43.3/docs/recipes/README.md#无需模型的本地复跑)。
+[《七号码头》60 秒成片与五步回执](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Watch the film and replay the edit](https://xixihhhh.github.io/workflows/e2e-delivery/) · [13 个免安装 Web Studio 与实测](https://xixihhhh.github.io/zh.html#proofs) · [HotClip 15 秒审片挑战](https://xixihhhh.github.io/hotclip/review-challenge.html)
 
-[《七号码头》60 秒成片与五步回执](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Watch the film and replay the edit](https://xixihhhh.github.io/workflows/e2e-delivery/) · [11 个免安装实测](https://xixihhhh.github.io/zh.html#proofs) · [SkillGate 开源技能安全公开榜](https://xixihhhh.github.io/mcptape/leaderboard.html)
+**Wave-11 + Wave-12 全生态里程碑（21 款开源产品 / 25 个仓库 · 15 个 MCP 服务 · 190/190 全标注工具 · 21/21 官方目录就绪插件）**：发布四大旗舰突破 —— **CutStudio v1.0**（WebGPU WGSL + WebCodecs 4K 浏览器非编、OPFS 本地库与 RFC-6455 实时 AI MCP 桥接）、**DubForge**（开源本地视频翻译、声纹参考提取、M&E 自动闪避与口型同步配音工作站）、**OrbitReel**（零 Blender 3D 产品发布与关键帧运镜工作室）、**HotClip v0.44**（开源本地 Descript 多机位 GCC-PHAT 自动对齐、发言人自动导播与删词多机位联动裁剪）；同步升级 **BeatDeck v0.2**（字幕导入、多场景 6 转场、12 模板、4K60/ProRes 4444）、**MCPTape v0.7**（12 条安全规则含 Tool Poisoning 与 Rug-Pull 锁、5 套策略预设、PR 评论渲染、25 条公开榜）、**ClipForge v0.20.2**（47 MCP 工具 + CutStudio 工程导出）、**ScreenForge v0.6**（点击聚光灯暗角 + CutStudio 叠加包）与 **RevCut v0.5**（CutBridge Timeline Patch v1 导出）。
 
-**Wave-10 全生态里程碑（19 款开源产品 · 13 个 MCP 服务 · 155/155 全标注工具 · 19/19 官方目录就绪插件）**：全新推出 **CutStudio（统一六阶段视频制片总台）** 与 **BeatDeck（无代码音频卡点动效引擎 + 8 大模板 + 真透明 Alpha WebM）**；升级 **MCPTape v0.6.0** 5 层运行时沙箱防火墙（`mcptape guard`）、SkillGate 开源安全体检公开榜与 SVG 徽章；全生态 13 个 MCP 服务 **155/155** 个工具补齐 2026 标准 `annotations`，19 款插件全部配齐 512×512 PNG 品牌图标（`0 ICON_MISSING`）。
-
-## Local video delivery · 从剪辑到交付
+## Local video delivery · 从剪辑、配音、3D 到浏览器非编
 
 | Tool | What to check · 验收重点 |
 |---|---|
-| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.43.3](https://github.com/xixihhhh/hotclip/releases/tag/v0.43.3) | [Reuse the layout for episode two](https://xixihhhh.github.io/tools/hotclip/) · 双语字幕光学断行、两遍 EBU R128 响度母带、IPv6 SSRF 加固与 16/16 全标注 MCP 工具 |
-| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.20.1](https://github.com/xixihhhh/clipforge/releases/tag/v0.20.1) | [Timeline Patch v1, C2PA provenance & export QC](https://xixihhhh.github.io/tools/clipforge/) · 可逆 Timeline Patch v1（与 CutBridge/CutStudio 互通）、镜头级 C2PA 2.1 血统审计、Lightricks `LTX-2.5` 与 46/46 全标注 MCP 工具 |
+| [HotClip](https://github.com/xixihhhh/hotclip) · [v0.44.0](https://github.com/xixihhhh/hotclip/releases/tag/v0.44.0) | [Multi-Cam Auto-Director playground](https://xixihhhh.github.io/hotclip/multicam-studio.html) · 开源本地 Descript 多机位 GCC-PHAT 自动对齐、发言人自动导播、文本删词连带裁剪、BeatDeck/CutStudio 互导、双语光学排版、EBU R128 母带与 20/20 全标注 MCP 工具 |
+| [ClipForge](https://github.com/xixihhhh/clipforge) · [v0.20.2](https://github.com/xixihhhh/clipforge/releases/tag/v0.20.2) | [CutStudio bundle export, Timeline Patch v1 & C2PA](https://xixihhhh.github.io/tools/clipforge/) · 一键导出 CutStudio 工程包（零本机路径泄漏）、可逆 Timeline Patch v1、镜头级 C2PA 2.1 血统审计、Lightricks `LTX-2.5` 与 47/47 全标注 MCP 工具（`clipforge-mcp@0.6.2`） |
 | [CutBridge](https://github.com/xixihhhh/cutbridge) · [v0.9.1](https://github.com/xixihhhh/cutbridge/releases/tag/v0.9.1) | [Multi-track Timeline Patch & C2PA playground](https://xixihhhh.github.io/cutbridge/inspector.html) · 零依赖开源 Agentic `Timeline Patch v1` 与跨格式 C2PA 血统验真（16/16 全标注 MCP），另有 [13 组 OTIO 样本](https://xixihhhh.github.io/cutbridge/otio-benchmark.html)与 [88 例矩阵](https://xixihhhh.github.io/cutbridge/conformance-matrix.html?lang=zh) |
-| [RevCut](https://github.com/xixihhhh/revcut) · [v0.4.1](https://github.com/xixihhhh/revcut/releases/tag/v0.4.1) | [Isochronous dub-fit preview](https://xixihhhh.github.io/revcut/dub-review-demo.html#dub-fit) · 多语言配音时长拟合与绿/黄/红分级无变调对齐（4/4 全标注 MCP），[三语闪避混音审听](https://xixihhhh.github.io/revcut/dub-review-demo.html?lang=zh) |
+| [RevCut](https://github.com/xixihhhh/revcut) · [v0.5.0](https://github.com/xixihhhh/revcut/releases/tag/v0.5.0) | [Dub-fit & CutBridge Timeline Patch v1 export](https://xixihhhh.github.io/revcut/dub-review-demo.html#dub-fit) · 多语配音时长拟合确定性编译为 `cutbridge.timeline-patch.v1` JSON（红牌句隔离防加速）、三语 M&E 闪避混音与 5/5 全标注 MCP 工具 |
 | [Dramake](https://github.com/xixihhhh/ai-short-drama-skill) · [v1.7.1](https://github.com/xixihhhh/ai-short-drama-skill/releases/tag/v1.7.1) | [Interactive animatic lab](https://xixihhhh.github.io/ai-short-drama-skill/animatic-lab.html) · 14 套 2027-01 一线模型预设、全量 `license_tier` 血统透传、`--commercial-safe-only` 路由与 9/9 全标注 Python MCP（SDK 1.x/2.x 双通） |
-| [ScreenForge](https://github.com/xixihhhh/screenforge) · [v0.5.1](https://github.com/xixihhhh/screenforge/releases/tag/v0.5.1) | [Studio bezels, 3D tilt & keystroke HUD](https://xixihhhh.github.io/tools/screenforge/) · macOS/浏览器/手机三套设备边框、速度联动轻 3D 透视倾斜、快捷键 HUD 与 9/9 全标注 MCP 工具 |
-| [CutStudio](https://github.com/xixihhhh/cutstudio) · [v0.1.0](https://github.com/xixihhhh/cutstudio/releases/tag/v0.1.0) | [Unified 6-stage NLE workbench](https://xixihhhh.github.io/cutstudio/) · **全新统一制片总台**：零依赖三栏式本地非编、中英文导演意图编译器、逐帧可逆 Timeline Patch v1、C2PA 2.1 血统与 8/8 全标注 MCP 工具 |
-| [BeatDeck](https://github.com/xixihhhh/beatdeck) · [v0.1.0](https://github.com/xixihhhh/beatdeck/releases/tag/v0.1.0) | [No-code beat-driven motion studio](https://xixihhhh.github.io/beatdeck/zh/) · **全新无代码音频卡点动效引擎**：本地频谱通量 BPM 检出、确定性二阶弹簧物理、8 大商业模板、FFmpeg MP4 & 真透明 `yuva420p` Alpha WebM 与 8/8 全标注 MCP 工具 |
+| [ScreenForge](https://github.com/xixihhhh/screenforge) · [v0.6.0](https://github.com/xixihhhh/screenforge/releases/tag/v0.6.0) | [Smart Click Spotlight, 3D tilt & CutStudio overlay](https://xixihhhh.github.io/tools/screenforge/) · 120Hz 弹簧点击聚光灯暗角、`cutstudio.overlay.v1` V2 叠加轨导出、三套设备边框、3D 倾斜、快捷键 HUD 与 10/10 全标注 MCP 工具 |
+| [CutStudio](https://github.com/xixihhhh/cutstudio) · [v1.0.0](https://github.com/xixihhhh/cutstudio/releases/tag/v1.0.0) | [WebGPU WGSL + WebCodecs 4K browser NLE](https://xixihhhh.github.io/cutstudio/) · **旗舰 1.0 正式版**：真 WebGPU 着色器调色/LUT/绿幕抠像/GPU 转场、零依赖 ISO-BMFF 硬件 MP4 直出、OPFS 工程库、回环 RFC-6455 实时 AI MCP 桥接与 14/14 全标注 MCP 工具 |
+| [DubForge](https://github.com/xixihhhh/dubforge) · [v0.1.0](https://github.com/xixihhhh/dubforge/releases/tag/v0.1.0) | [Split-screen local dubbing & lip-sync studio](https://xixihhhh.github.io/dubforge/) · **全新本地视频翻译与配音工作站**：Demucs/中侧 M&E 伴奏分离、−16 LUFS 零样本声纹参考切片、8 语种等时拟合、−14 LUFS 闪避母带、MuseTalk/LatentSync/RunPod 口型同步与 10/10 全标注 MCP 工具 |
+| [OrbitReel](https://github.com/xixihhhh/orbitreel) · [v0.1.0](https://github.com/xixihhhh/orbitreel/releases/tag/v0.1.0) | [Zero-Blender WebGL2 3D product launch studio](https://xixihhhh.github.io/orbitreel/) · **全新零 Blender 3D 发布台**：5 套金属/玻璃程序化设备样机、8 套商业发布预设、贝塞尔/弹簧关键帧运镜、动态视频屏幕贴图、FFmpeg MP4 & 透明 Alpha WebM 与 10/10 全标注 MCP 工具 |
+| [BeatDeck](https://github.com/xixihhhh/beatdeck) · [v0.2.0](https://github.com/xixihhhh/beatdeck/releases/tag/v0.2.0) | [Caption-driven 12-template motion studio](https://xixihhhh.github.io/beatdeck/zh/) · SRT/VTT/HotClip 逐词字幕导入吸附强拍、多场景 6 种物理转场、12 套商业模板、浏览器真 WebM 导出、FFmpeg 4K60/ProRes 4444 与 10/10 全标注 MCP 工具 |
 
-[中文工具目录](https://xixihhhh.github.io/zh.html) · [All 19 projects](https://xixihhhh.github.io/) · [Timeline tests](https://xixihhhh.github.io/benchmarks/timeline-fidelity/)
+[中文工具目录](https://xixihhhh.github.io/zh.html) · [All 21 products](https://xixihhhh.github.io/) · [Timeline tests](https://xixihhhh.github.io/benchmarks/timeline-fidelity/)
 
 <details>
 <summary>Media workflows · 视频工作流</summary>
@@ -37,7 +37,7 @@
 <summary>Agent verification · 开发者验证工具</summary>
 
 - [TaskProof](https://github.com/xixihhhh/taskproof) · [v0.3.1](https://github.com/xixihhhh/taskproof/releases/tag/v0.3.1) · [Check the permission saved after an invitation (5/5 annotated MCP tools)](https://xixihhhh.github.io/tools/taskproof/).
-- [MCPTape](https://github.com/xixihhhh/mcptape) · [v0.6.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.6.0) · [5-layer runtime MCP firewall (`mcptape guard`), SkillGate Public Security Leaderboard & SVG badges (`mcptape badge`), offline static audit (`audit-skill` + SARIF 2.1.0) & `eval-skill`](https://xixihhhh.github.io/mcptape/leaderboard.html).
+- [MCPTape](https://github.com/xixihhhh/mcptape) · [v0.7.0](https://github.com/xixihhhh/mcptape/releases/tag/v0.7.0) · [12-rule runtime & static MCP firewall (`mcptape guard` with Tool Poisoning & SHA-256 Rug-Pull schema lock), 5 `guard-init` presets, GitHub `pr-comment` renderer & 25-entry SkillGate Security Leaderboard](https://xixihhhh.github.io/mcptape/leaderboard.html).
 - [UIProof](https://github.com/xixihhhh/uiproof) · [v0.4.1](https://github.com/xixihhhh/uiproof/releases/tag/v0.4.1) · [Compare layout shifts in light and dark themes (8/8 annotated MCP tools)](https://xixihhhh.github.io/tools/uiproof/).
 
 </details>
@@ -60,9 +60,9 @@ Open a sample and let the first load finish before going offline. 首次加载�
 
 ## Install and verify · 按需安装
 
-[Homebrew · ten formulas and two Apple silicon casks](https://github.com/xixihhhh/homebrew-tap) · [Windows Scoop bucket](https://github.com/xixihhhh/scoop-bucket) · [Agent setup](https://xixihhhh.github.io/#agents)
+[Homebrew · twelve formulas and two Apple silicon casks](https://github.com/xixihhhh/homebrew-tap) · [Windows Scoop bucket (5 packages + WinGet 1.28.0)](https://github.com/xixihhhh/scoop-bucket) · [Agent setup](https://xixihhhh.github.io/#agents)
 
-[19 plugins for Claude Code and Codex (13 MCP servers, 155 annotated tools, 0 ICON_MISSING)](https://github.com/xixihhhh/xixihhhh.github.io#install-one-plugin) · [中文安装说明](https://xixihhhh.github.io/zh.html#agents)
+[21 plugins for Claude Code and Codex (15 MCP servers, 190 annotated tools, 0 ICON_MISSING)](https://github.com/xixihhhh/xixihhhh.github.io#install-one-plugin) · [中文安装说明](https://xixihhhh.github.io/zh.html#agents)
 
 Use the tagged release or a fully qualified package name. Check the file digest and platform before installing. Local examples and connected providers have different data flows. Review the project guide before enabling a paid service.
 
@@ -70,7 +70,7 @@ Use the tagged release or a fully qualified package name. Check the file digest 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-stats-dark.svg">
-  <img alt="Repository, star, fork, release and asset download counts across 19 projects" src="./assets/portfolio-stats-light.svg" width="100%">
+  <img alt="Repository, star, fork, release and asset download counts across 21 projects" src="./assets/portfolio-stats-light.svg" width="100%">
 </picture>
 
 <details>

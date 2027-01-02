@@ -132,6 +132,22 @@ PORTFOLIO_EXTRA_REPOS = [
         "accent_light": "#4338CA",
     },
     {
+        "slug": "dubforge",
+        "full_name": "xixihhhh/dubforge",
+        "display_name": "DubForge",
+        "category": "core",
+        "accent_dark": "#F59E0B",
+        "accent_light": "#D97706",
+    },
+    {
+        "slug": "orbitreel",
+        "full_name": "xixihhhh/orbitreel",
+        "display_name": "OrbitReel",
+        "category": "core",
+        "accent_dark": "#3B82F6",
+        "accent_light": "#1D4ED8",
+    },
+    {
         "slug": "beatdeck",
         "full_name": "xixihhhh/beatdeck",
         "display_name": "BeatDeck",
