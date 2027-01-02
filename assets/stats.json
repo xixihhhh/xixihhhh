@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-31T04:19:20Z",
+  "updated_at": "2027-01-02T00:34:10Z",
   "totals": {
-    "stars": 2601,
-    "forks": 526,
-    "release_downloads": 44884,
-    "releases": 215
+    "stars": 2606,
+    "forks": 529,
+    "release_downloads": 45757,
+    "releases": 218
   },
   "repos": [
     {
@@ -12,11 +12,11 @@
       "repo": "xixihhhh/clipforge",
       "name": "ClipForge",
       "category": "core",
-      "stars": 1798,
-      "forks": 398,
-      "latest_release": "v0.19.1",
-      "release_count": 136,
-      "release_downloads": 21565,
+      "stars": 1801,
+      "forks": 401,
+      "latest_release": "v0.20.0",
+      "release_count": 137,
+      "release_downloads": 22073,
       "license": "AGPL-3.0"
     },
     {
@@ -24,11 +24,11 @@
       "repo": "xixihhhh/hotclip",
       "name": "HotClip",
       "category": "core",
-      "stars": 635,
+      "stars": 637,
       "forks": 105,
-      "latest_release": "v0.43.1",
-      "release_count": 63,
-      "release_downloads": 22975,
+      "latest_release": "v0.43.2",
+      "release_count": 64,
+      "release_downloads": 23324,
       "license": "AGPL-3.0"
     },
     {
@@ -38,19 +38,19 @@
       "category": "core",
       "stars": 168,
       "forks": 23,
-      "latest_release": "v1.6.1",
-      "release_count": 16,
-      "release_downloads": 344,
+      "latest_release": "v1.7.0",
+      "release_count": 17,
+      "release_downloads": 360,
       "license": "MIT"
     }
   ],
   "portfolio": {
     "totals": {
       "repos": 17,
-      "stars": 2606,
-      "forks": 527,
-      "releases": 291,
-      "release_downloads": 46502
+      "stars": 2611,
+      "forks": 530,
+      "releases": 298,
+      "release_downloads": 47459
     },
     "repos": [
       {
@@ -58,11 +58,11 @@
         "repo": "xixihhhh/clipforge",
         "name": "ClipForge",
         "category": "core",
-        "stars": 1798,
-        "forks": 398,
-        "latest_release": "v0.19.1",
-        "release_count": 136,
-        "release_downloads": 21565,
+        "stars": 1801,
+        "forks": 401,
+        "latest_release": "v0.20.0",
+        "release_count": 137,
+        "release_downloads": 22073,
         "license": "AGPL-3.0"
       },
       {
@@ -70,11 +70,11 @@
         "repo": "xixihhhh/hotclip",
         "name": "HotClip",
         "category": "core",
-        "stars": 635,
+        "stars": 637,
         "forks": 105,
-        "latest_release": "v0.43.1",
-        "release_count": 63,
-        "release_downloads": 22975,
+        "latest_release": "v0.43.2",
+        "release_count": 64,
+        "release_downloads": 23324,
         "license": "AGPL-3.0"
       },
       {
@@ -84,9 +84,9 @@
         "category": "core",
         "stars": 168,
         "forks": 23,
-        "latest_release": "v1.6.1",
-        "release_count": 16,
-        "release_downloads": 344,
+        "latest_release": "v1.7.0",
+        "release_count": 17,
+        "release_downloads": 360,
         "license": "MIT"
       },
       {
@@ -98,7 +98,7 @@
         "forks": 0,
         "latest_release": "v0.3.0",
         "release_count": 3,
-        "release_downloads": 111,
+        "release_downloads": 117,
         "license": "MIT"
       },
       {
@@ -110,7 +110,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 109,
+        "release_downloads": 112,
         "license": "MIT"
       },
       {
@@ -120,9 +120,9 @@
         "category": "core",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.6.1",
-        "release_count": 7,
-        "release_downloads": 101,
+        "latest_release": "v0.7.0",
+        "release_count": 8,
+        "release_downloads": 114,
         "license": "MIT"
       },
       {
@@ -134,7 +134,7 @@
         "forks": 0,
         "latest_release": "v0.5.0",
         "release_count": 5,
-        "release_downloads": 108,
+        "release_downloads": 115,
         "license": "MIT"
       },
       {
@@ -144,9 +144,9 @@
         "category": "engineering",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.4.0",
-        "release_count": 5,
-        "release_downloads": 80,
+        "latest_release": "v0.5.0",
+        "release_count": 6,
+        "release_downloads": 85,
         "license": "MIT"
       },
       {
@@ -156,9 +156,9 @@
         "category": "core",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.7.1",
-        "release_count": 9,
-        "release_downloads": 396,
+        "latest_release": "v0.7.2",
+        "release_count": 10,
+        "release_downloads": 426,
         "license": "MIT"
       },
       {
@@ -170,7 +170,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 5,
-        "release_downloads": 113,
+        "release_downloads": 115,
         "license": "MIT"
       },
       {
@@ -180,9 +180,9 @@
         "category": "core",
         "stars": 2,
         "forks": 0,
-        "latest_release": "v0.8.0",
-        "release_count": 9,
-        "release_downloads": 138,
+        "latest_release": "v0.9.0",
+        "release_count": 10,
+        "release_downloads": 151,
         "license": "MIT"
       },
       {
@@ -254,7 +254,7 @@
         "forks": 0,
         "latest_release": "v0.4.0",
         "release_count": 4,
-        "release_downloads": 63,
+        "release_downloads": 68,
         "license": "MIT"
       }
     ]
