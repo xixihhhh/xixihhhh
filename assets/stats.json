@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-02T04:33:18Z",
+  "updated_at": "2027-01-02T08:59:45Z",
   "totals": {
-    "stars": 2606,
+    "stars": 2607,
     "forks": 530,
-    "release_downloads": 45982,
-    "releases": 224
+    "release_downloads": 46098,
+    "releases": 225
   },
   "repos": [
     {
@@ -16,7 +16,7 @@
       "forks": 401,
       "latest_release": "v0.20.2",
       "release_count": 139,
-      "release_downloads": 22157,
+      "release_downloads": 22208,
       "license": "AGPL-3.0"
     },
     {
@@ -28,7 +28,7 @@
       "forks": 106,
       "latest_release": "v0.44.0",
       "release_count": 67,
-      "release_downloads": 23455,
+      "release_downloads": 23518,
       "license": "AGPL-3.0"
     },
     {
@@ -36,21 +36,21 @@
       "repo": "xixihhhh/ai-short-drama-skill",
       "name": "Dramake",
       "category": "core",
-      "stars": 168,
+      "stars": 169,
       "forks": 23,
-      "latest_release": "v1.7.1",
-      "release_count": 18,
-      "release_downloads": 370,
+      "latest_release": "v1.7.2",
+      "release_count": 19,
+      "release_downloads": 372,
       "license": "MIT"
     }
   ],
   "portfolio": {
     "totals": {
       "repos": 21,
-      "stars": 2611,
+      "stars": 2612,
       "forks": 531,
-      "releases": 323,
-      "release_downloads": 47846
+      "releases": 329,
+      "release_downloads": 47998
     },
     "repos": [
       {
@@ -62,7 +62,7 @@
         "forks": 401,
         "latest_release": "v0.20.2",
         "release_count": 139,
-        "release_downloads": 22157,
+        "release_downloads": 22208,
         "license": "AGPL-3.0"
       },
       {
@@ -74,7 +74,7 @@
         "forks": 106,
         "latest_release": "v0.44.0",
         "release_count": 67,
-        "release_downloads": 23455,
+        "release_downloads": 23518,
         "license": "AGPL-3.0"
       },
       {
@@ -82,11 +82,11 @@
         "repo": "xixihhhh/ai-short-drama-skill",
         "name": "Dramake",
         "category": "core",
-        "stars": 168,
+        "stars": 169,
         "forks": 23,
-        "latest_release": "v1.7.1",
-        "release_count": 18,
-        "release_downloads": 370,
+        "latest_release": "v1.7.2",
+        "release_count": 19,
+        "release_downloads": 372,
         "license": "MIT"
       },
       {
@@ -98,7 +98,7 @@
         "forks": 0,
         "latest_release": "v0.3.1",
         "release_count": 4,
-        "release_downloads": 131,
+        "release_downloads": 134,
         "license": "MIT"
       },
       {
@@ -110,7 +110,7 @@
         "forks": 0,
         "latest_release": "v0.5.0",
         "release_count": 6,
-        "release_downloads": 131,
+        "release_downloads": 133,
         "license": "MIT"
       },
       {
@@ -122,7 +122,7 @@
         "forks": 0,
         "latest_release": "v0.7.1",
         "release_count": 9,
-        "release_downloads": 126,
+        "release_downloads": 128,
         "license": "MIT"
       },
       {
@@ -134,7 +134,7 @@
         "forks": 0,
         "latest_release": "v0.6.0",
         "release_count": 7,
-        "release_downloads": 132,
+        "release_downloads": 135,
         "license": "MIT"
       },
       {
@@ -146,7 +146,7 @@
         "forks": 0,
         "latest_release": "v0.7.0",
         "release_count": 8,
-        "release_downloads": 96,
+        "release_downloads": 97,
         "license": "MIT"
       },
       {
@@ -158,7 +158,7 @@
         "forks": 0,
         "latest_release": "v0.7.3",
         "release_count": 11,
-        "release_downloads": 452,
+        "release_downloads": 457,
         "license": "MIT"
       },
       {
@@ -170,7 +170,7 @@
         "forks": 0,
         "latest_release": "v0.4.1",
         "release_count": 6,
-        "release_downloads": 127,
+        "release_downloads": 128,
         "license": "MIT"
       },
       {
@@ -182,7 +182,7 @@
         "forks": 0,
         "latest_release": "v0.9.1",
         "release_count": 11,
-        "release_downloads": 164,
+        "release_downloads": 167,
         "license": "MIT"
       },
       {
@@ -192,9 +192,9 @@
         "category": "core",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v1.0.0",
-        "release_count": 3,
-        "release_downloads": 15,
+        "latest_release": "v1.1.0",
+        "release_count": 4,
+        "release_downloads": 19,
         "license": "MIT"
       },
       {
@@ -204,9 +204,9 @@
         "category": "core",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 3,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 6,
         "license": "MIT"
       },
       {
@@ -216,9 +216,9 @@
         "category": "core",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.1.0",
-        "release_count": 1,
-        "release_downloads": 3,
+        "latest_release": "v0.2.0",
+        "release_count": 2,
+        "release_downloads": 5,
         "license": "MIT"
       },
       {
@@ -228,9 +228,9 @@
         "category": "core",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.2.0",
-        "release_count": 2,
-        "release_downloads": 12,
+        "latest_release": "v0.2.1",
+        "release_count": 3,
+        "release_downloads": 19,
         "license": "MIT"
       },
       {
@@ -276,8 +276,8 @@
         "category": "labs",
         "stars": 0,
         "forks": 0,
-        "latest_release": "v0.5.0",
-        "release_count": 5,
+        "latest_release": "v0.6.0",
+        "release_count": 6,
         "release_downloads": 95,
         "license": "MIT"
       },
