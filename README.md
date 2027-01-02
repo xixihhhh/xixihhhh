@@ -6,7 +6,7 @@
 
 [《七号码头》60 秒成片与五步回执](https://xixihhhh.github.io/zh/workflows/e2e-delivery/) · [Watch the film and replay the edit](https://xixihhhh.github.io/workflows/e2e-delivery/) · [13 个免安装 Web Studio 与实测](https://xixihhhh.github.io/zh.html#proofs) · [HotClip 15 秒审片挑战](https://xixihhhh.github.io/hotclip/review-challenge.html)
 
-**Wave-13 全生态里程碑（21 款开源产品 / 25 个仓库 · 15 个 MCP 服务 · 191/191 全标注工具 · 21/21 官方目录就绪插件 · 0 个未关闭 Issue）**：六大主力全面升级 —— **CutStudio v1.1.0**（纯 TS 双轨 `avc1` + `mp4a` AAC ISO-BMFF 封装器 + 浏览器 WebCodecs `AudioEncoder` 有声 4K MP4 直出）、**DubForge v0.2.0**（严格回环 `dubforge studio` 本地可视化配音工作站 + `206` Range 流媒体 + 固定 `.mcp.json`）、**OrbitReel v0.2.0**（纯 TS FFT 音频卡点 3D 运镜 + 内置 48kHz 立体声配乐有声 MP4 + 回环 `orbitreel studio` + **11/11** 全标注 MCP）、**BeatDeck v0.2.1**（零 404 固定 `.mcp.json` + 真机首屏视觉）、**Dramake v1.7.2**（动态故事板实验室 Hero 视觉与 6 镜实录 GIF）及 **CullDesk v0.6.0**（纯 TS 全主流相机 RAW 内嵌预览 `.ARW/.CR3/.NEF/.RAF/.DNG/.ORF/.RW2/.PEF` + Lightroom/Darktable `.xmp` & Capture One `.cos` 旁车导出）。
+**Wave-13 全生态里程碑（21 款开源产品 / 25 个仓库 · 15 个 MCP 服务 · 191/191 全标注工具 · 21/21 官方目录就绪插件）**：六大主力全面升级 —— **CutStudio v1.1.0**（纯 TS 双轨 `avc1` + `mp4a` AAC ISO-BMFF 封装器 + 浏览器 WebCodecs `AudioEncoder` 有声 4K MP4 直出）、**DubForge v0.2.0**（严格回环 `dubforge studio` 本地可视化配音工作站 + `206` Range 流媒体 + 固定 `.mcp.json`）、**OrbitReel v0.2.0**（纯 TS FFT 音频卡点 3D 运镜 + 内置 48kHz 立体声配乐有声 MP4 + 回环 `orbitreel studio` + **11/11** 全标注 MCP）、**BeatDeck v0.2.1**（零 404 固定 `.mcp.json` + 真机首屏视觉）、**Dramake v1.7.2**（动态故事板实验室 Hero 视觉与 6 镜实录 GIF）及 **CullDesk v0.6.0**（纯 TS 全主流相机 RAW 内嵌预览 `.ARW/.CR3/.NEF/.RAF/.DNG/.ORF/.RW2/.PEF` + Lightroom/Darktable `.xmp` & Capture One `.cos` 旁车导出）。
 
 ## Local video delivery · 从剪辑、配音、3D 到浏览器非编
 
